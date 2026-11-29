@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-28T08:40:15.788Z",
+  "generatedAt": "2026-11-29T08:18:19.826Z",
   "tabs": [
     {
       "id": "free",
@@ -1116,12 +1116,12 @@
       },
       "tab": "free",
       "release": {
-        "version": "11.36.0",
-        "url": "https://download.pdf24.org/pdf24-creator-11.36.0-x64.msi",
-        "fileName": "pdf24-creator-11.36.0-x64.msi",
+        "version": "11.36.1",
+        "url": "https://download.pdf24.org/pdf24-creator-11.36.1-x64.msi",
+        "fileName": "pdf24-creator-11.36.1-x64.msi",
         "installerType": "wix",
         "silentArgs": null,
-        "sha256": "dda88091641ffad60048caeb1f7582bbd63b6233064b95d390de1e99d9f56056"
+        "sha256": "1ac000e030e8a2dcd56e3f23a905c3b3ffdee18d1a0187472013e3d6eecb5622"
       }
     },
     {
@@ -2880,14 +2880,14 @@
       },
       "tab": "free",
       "release": {
-        "version": "2.4.7",
-        "url": "https://github.com/agalwood/Motrix/releases/download/v2.4.7/Motrix-Setup-2.4.7.exe",
-        "fileName": "Motrix-Setup-2.4.7.exe",
+        "version": "2.4.8",
+        "url": "https://github.com/agalwood/Motrix/releases/download/v2.4.8/Motrix-Setup-2.4.8.exe",
+        "fileName": "Motrix-Setup-2.4.8.exe",
         "installerType": "nullsoft",
         "silentArgs": [
           "/S"
         ],
-        "sha256": "7c421d2e1618a508355dff5e199dd2d8127b61af89a932fcab99feeed3635cc5"
+        "sha256": "b67db0ba78c17eab14121f1421ca00840dc981ea7770a56137a173ba08a38a4a"
       }
     },
     {
@@ -3916,7 +3916,7 @@
         "version": "6.0.2",
         "build": "2026-08-12|6102432|\"5cebb5b671a423443563bbd50f9b151f\"",
         "url": "https://api.mumuplayer.com/api/dl/win?channel=gw-overseas12",
-        "fileName": "MuMu_6.0.2_13HHCIaC.exe",
+        "fileName": "MuMu_6.0.2_13NsDeAC.exe",
         "installerType": "exe",
         "silentArgs": null,
         "sha256": null,
@@ -3964,14 +3964,14 @@
       },
       "tab": "games",
       "release": {
-        "version": "2026-11-10",
-        "build": "2026-11-10|138403072|\"6af2b5d8-83fdd00\"",
+        "version": "2026-11-11",
+        "build": "2026-11-11|139060480|\"6af4252c-849e500\"",
         "url": "https://www.memuplay.com/download-en.php?file_name=Download-MEmu-Setup&from=official_release",
         "fileName": "MEmu-Setup.exe",
         "installerType": "exe",
         "silentArgs": null,
         "sha256": null,
-        "size": 138403072
+        "size": 139060480
       }
     },
     {
@@ -4147,13 +4147,13 @@
       },
       "tab": "games",
       "release": {
-        "version": "2026-11-27",
+        "version": "2026-11-29",
         "url": "https://github.com/Vita3K/Vita3K/releases/download/continuous/windows-latest.zip",
         "fileName": "windows-latest.zip",
         "installerType": "zip",
         "silentArgs": null,
         "sha256": null,
-        "size": 38265350
+        "size": 38289397
       }
     },
     {
