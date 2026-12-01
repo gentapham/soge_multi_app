@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-30T09:26:58.212Z",
+  "generatedAt": "2026-12-01T17:01:43.942Z",
   "tabs": [
     {
       "id": "free",
@@ -303,7 +303,7 @@
       },
       "tab": "free",
       "release": {
-        "version": "158.0.8127.89",
+        "version": "156.0.8078.80",
         "url": "https://dl.google.com/dl/chrome/install/googlechromestandaloneenterprise64.msi",
         "fileName": "googlechromestandaloneenterprise64.msi",
         "installerType": "wix",
@@ -354,15 +354,15 @@
       },
       "tab": "free",
       "release": {
-        "version": "158.1.100.58",
-        "url": "https://github.com/brave/brave-browser/releases/download/v1.100.58/BraveBrowserStandaloneSetup.exe",
+        "version": "157.1.99.57",
+        "url": "https://github.com/brave/brave-browser/releases/download/v1.99.57/BraveBrowserStandaloneSetup.exe",
         "fileName": "BraveBrowserStandaloneSetup.exe",
         "installerType": "exe",
         "silentArgs": [
           "/silent",
           "/install"
         ],
-        "sha256": "2802553c89831effe624bd1b0dd8e39c463e03a1224d557441350a5586e559ce"
+        "sha256": "7bc828e01df2807b8c7a515d4c3fed7203ad68a5d6d2e2d38109db21f8177d7f"
       }
     },
     {
@@ -380,15 +380,15 @@
       },
       "tab": "free",
       "release": {
-        "version": "160.0.1",
-        "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/160.0.1/win64/en-US/Firefox%20Setup%20160.0.1.exe",
-        "fileName": "Firefox Setup 160.0.1.exe",
+        "version": "159.0.1",
+        "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/159.0.1/win64/en-US/Firefox%20Setup%20159.0.1.exe",
+        "fileName": "Firefox Setup 159.0.1.exe",
         "installerType": "nullsoft",
         "silentArgs": [
           "/S",
           "/PreventRebootRequired=true"
         ],
-        "sha256": "768e29619f3463c157f20c5ab1e4d480acfb0d84f1a39ee60ef3151fed91ceb2"
+        "sha256": "729af643b8e0a3809d6153a57a448cb96a01e6fa5e2e7ff782152ede6202eadd"
       }
     },
     {
@@ -430,14 +430,14 @@
       },
       "tab": "free",
       "release": {
-        "version": "161.0-1",
-        "url": "https://dl.librewolf.net/librewolf/161.0-1/librewolf-161.0-1-windows-x86_64-setup.exe",
-        "fileName": "librewolf-161.0-1-windows-x86_64-setup.exe",
+        "version": "160.0-1",
+        "url": "https://dl.librewolf.net/librewolf/160.0-1/librewolf-160.0-1-windows-x86_64-setup.exe",
+        "fileName": "librewolf-160.0-1-windows-x86_64-setup.exe",
         "installerType": "nullsoft",
         "silentArgs": [
           "/S"
         ],
-        "sha256": "7507bffc68cbcc05fb66f46c8d6f9913193ee6bc7b871333cce6432742400df1"
+        "sha256": "5a4c9d7593dd7f50d616c203e5586e4e31fd99c0d54eee769c7997de2bc5df97"
       }
     },
     {
@@ -480,15 +480,15 @@
       },
       "tab": "free",
       "release": {
-        "version": "12.21.0@159.0",
-        "url": "https://github.com/Floorp-Projects/Floorp/releases/download/v12.21.0/floorp-windows-x86_64.installer.exe",
+        "version": "12.20.2@158.0.1",
+        "url": "https://github.com/Floorp-Projects/Floorp/releases/download/v12.20.2/floorp-windows-x86_64.installer.exe",
         "fileName": "floorp-windows-x86_64.installer.exe",
         "installerType": "nullsoft",
         "silentArgs": [
           "/S",
           "/PreventRebootRequired=true"
         ],
-        "sha256": "e5591a25e104189fe882814f2b4c0c8f745c5b38af5c4e206deca563e950148d"
+        "sha256": "25a6f8622ce887f056b7df3f7b9dd132ca6c61b789169b0afcd6c086f6ac84f6"
       }
     },
     {
@@ -574,16 +574,16 @@
       },
       "tab": "free",
       "release": {
-        "version": "8.3.4191.47",
-        "url": "https://downloads.vivaldi.com/stable/Vivaldi.8.3.4191.47.x64.exe",
-        "fileName": "Vivaldi.8.3.4191.47.x64.exe",
+        "version": "8.3.4191.45",
+        "url": "https://downloads.vivaldi.com/stable/Vivaldi.8.3.4191.45.x64.exe",
+        "fileName": "Vivaldi.8.3.4191.45.x64.exe",
         "installerType": "exe",
         "silentArgs": [
           "--vivaldi-silent",
           "--do-not-launch-chrome",
           "--system-level"
         ],
-        "sha256": "be76967567c83ee3c1bbc54b93369fb4a3f9f1c50f4d647fc690cba88f59c6d2"
+        "sha256": "cbe5ea26a0e2c1d5cdc17ccc0bc754c036ea6606dc4eeb4536cba697faba8ba7"
       }
     },
     {
@@ -647,13 +647,13 @@
       },
       "tab": "free",
       "release": {
-        "version": "6.1.2",
+        "version": "6.1.3",
         "url": "https://github.com/lamquangminh/EVKey/releases/download/Release/EVKey.zip",
         "fileName": "EVKey.zip",
         "installerType": "zip",
         "silentArgs": null,
         "sha256": null,
-        "size": 1212164
+        "size": 1214316
       }
     },
     {
@@ -720,9 +720,9 @@
       },
       "tab": "free",
       "release": {
-        "version": "7.4.7",
-        "url": "https://github.com/telegramdesktop/tdesktop/releases/download/v7.4.7/td-setup-win-x64-7.4.7.exe",
-        "fileName": "td-setup-win-x64-7.4.7.exe",
+        "version": "7.4.4",
+        "url": "https://github.com/telegramdesktop/tdesktop/releases/download/v7.4.4/td-setup-win-x64-7.4.4.exe",
+        "fileName": "td-setup-win-x64-7.4.4.exe",
         "installerType": "inno",
         "silentArgs": [
           "/VERYSILENT",
@@ -730,7 +730,7 @@
           "/NORESTART",
           "/SP-"
         ],
-        "sha256": "8a58bbbfc1eb6497e5c1fd62d1b7c9e6856de1533aba6f72790a5b057612a378"
+        "sha256": "5e19f664bb01fafe8e5cece28ed976a4cf667e05e12d5b363536be74bc7689d7"
       }
     },
     {
@@ -748,12 +748,12 @@
       },
       "tab": "free",
       "release": {
-        "version": "1.0.9270",
-        "url": "https://stable.dl2.discordapp.net/distro/app/stable/win/x64/1.0.9270/DiscordSetup.exe",
+        "version": "1.0.9269",
+        "url": "https://stable.dl2.discordapp.net/distro/app/stable/win/x64/1.0.9269/DiscordSetup.exe",
         "fileName": "DiscordSetup.exe",
         "installerType": "exe",
         "silentArgs": null,
-        "sha256": "0d03d3b67a2c41335f65be94a0f7814af28e1c5d5dac3f1d525a7f28a63df856"
+        "sha256": "9ca4ffa4de89afa05d3db2e2db80474d6950ae9445f554e09117458ceb9e8381"
       }
     },
     {
@@ -991,14 +991,14 @@
       },
       "tab": "free",
       "release": {
-        "version": "2026.2.1.39815",
-        "url": "https://cdn01.foxitsoftware.com/product/reader/desktop/win/2026.2.1/FoxitPDFReader202621_L10N_Setup_x64.exe",
-        "fileName": "FoxitPDFReader202621_L10N_Setup_x64.exe",
+        "version": "2026.2.2.39862",
+        "url": "https://cdn01.foxitsoftware.com/product/reader/desktop/win/2026.2.2/FoxitPDFReader202622_L10N_Setup_x64.exe",
+        "fileName": "FoxitPDFReader202622_L10N_Setup_x64.exe",
         "installerType": "exe",
         "silentArgs": [
           "/quiet"
         ],
-        "sha256": "71f1a0cb46c0854e7b45d675f2ebbd5052261a0d95f6513dc6aa087c6350ee27"
+        "sha256": "a301b9ec3813990a80a334d67c93278bdd17627d1b89ba6649412a27ba2af42e"
       }
     },
     {
@@ -1015,8 +1015,8 @@
       },
       "tab": "free",
       "release": {
-        "version": "10.0.0",
-        "url": "https://github.com/ONLYOFFICE/DesktopEditors/releases/download/v10.0.0/DesktopEditors_x64.exe",
+        "version": "9.4.0",
+        "url": "https://github.com/ONLYOFFICE/DesktopEditors/releases/download/v9.4.0/DesktopEditors_x64.exe",
         "fileName": "DesktopEditors_x64.exe",
         "installerType": "inno",
         "silentArgs": [
@@ -1025,7 +1025,7 @@
           "/NORESTART",
           "/SP-"
         ],
-        "sha256": "e9f6df29bb09770cfc14c9ebb9bce881ff7ad9705d76b3faf038831fe248e46b"
+        "sha256": "a3b4a7353946a2d836eadfb8f59799f98b906ab961421c05c0bee00be9307a9f"
       }
     },
     {
@@ -1116,12 +1116,12 @@
       },
       "tab": "free",
       "release": {
-        "version": "11.36.1",
-        "url": "https://download.pdf24.org/pdf24-creator-11.36.1-x64.msi",
-        "fileName": "pdf24-creator-11.36.1-x64.msi",
+        "version": "11.36.0",
+        "url": "https://download.pdf24.org/pdf24-creator-11.36.0-x64.msi",
+        "fileName": "pdf24-creator-11.36.0-x64.msi",
         "installerType": "wix",
         "silentArgs": null,
-        "sha256": "1ac000e030e8a2dcd56e3f23a905c3b3ffdee18d1a0187472013e3d6eecb5622"
+        "sha256": "dda88091641ffad60048caeb1f7582bbd63b6233064b95d390de1e99d9f56056"
       }
     },
     {
@@ -1233,14 +1233,14 @@
       },
       "tab": "free",
       "release": {
-        "version": "10.0.8",
-        "url": "https://download.zotero.org/client/release/10.0.8/Zotero-10.0.8_x64_setup.exe",
-        "fileName": "Zotero-10.0.8_x64_setup.exe",
+        "version": "10.0.7",
+        "url": "https://download.zotero.org/client/release/10.0.7/Zotero-10.0.7_x64_setup.exe",
+        "fileName": "Zotero-10.0.7_x64_setup.exe",
         "installerType": "nullsoft",
         "silentArgs": [
           "/S"
         ],
-        "sha256": "1ba5d091fd24b50db1159c71650f55303d99c82e66494dc09eddab76a4179d73"
+        "sha256": "3958f6c32eb905e23ae385b157fc64a76f6102f69ec73020a602a41748ec5007"
       }
     },
     {
@@ -1555,8 +1555,8 @@
       },
       "tab": "free",
       "release": {
-        "version": "4.100.1",
-        "url": "https://desktop.docker.com/win/main/amd64/247138/Docker%20Desktop%20Installer.exe",
+        "version": "4.101.0",
+        "url": "https://desktop.docker.com/win/main/amd64/247714/Docker%20Desktop%20Installer.exe",
         "fileName": "Docker Desktop Installer.exe",
         "installerType": "exe",
         "silentArgs": [
@@ -1583,12 +1583,12 @@
       },
       "tab": "free",
       "release": {
-        "version": "4.4.0",
-        "url": "https://github.com/usebruno/bruno/releases/download/v4.4.0/bruno_4.4.0_x64_win.msi",
-        "fileName": "bruno_4.4.0_x64_win.msi",
+        "version": "4.2.1",
+        "url": "https://github.com/usebruno/bruno/releases/download/v4.2.1/bruno_4.2.1_x64_win.msi",
+        "fileName": "bruno_4.2.1_x64_win.msi",
         "installerType": "wix",
         "silentArgs": null,
-        "sha256": "c3c8e78d42913d811dbcba3c697d1b0d7df112157c1bd7be257819906fb70848"
+        "sha256": "28856d1f7d6d5ad50b1f5c5768c4f0934a1819e834030369791462ec4d7f573e"
       }
     },
     {
@@ -1680,12 +1680,12 @@
       },
       "tab": "free",
       "release": {
-        "version": "6.7.1",
-        "url": "https://sourceforge.net/projects/winscp/files/WinSCP/6.7.1/WinSCP-6.7.1.msi/download",
-        "fileName": "winscp-6.7.1.msi",
+        "version": "6.7",
+        "url": "https://sourceforge.net/projects/winscp/files/WinSCP/6.7/WinSCP-6.7.msi/download",
+        "fileName": "winscp-6.7.msi",
         "installerType": "wix",
         "silentArgs": null,
-        "sha256": "6f13955925447f0714bc8e6de9e9be7e59e5352422284c27f4ff0ad9c68cda6c"
+        "sha256": "bf69fb2ef3345ba7639f7ee4dcceac53198db9e5644926b39b2853931299e53e"
       }
     },
     {
@@ -1746,9 +1746,9 @@
       },
       "tab": "free",
       "release": {
-        "version": "3.32.10",
-        "url": "https://downloads.cursor.com/production/0d3b96e46ce65af82ed74bc6f14883b33e1a0597/win32/x64/system-setup/CursorSetup-x64-3.32.10.exe",
-        "fileName": "CursorSetup-x64-3.32.10.exe",
+        "version": "3.32.23",
+        "url": "https://downloads.cursor.com/production/faf07e4c9993ca8fd5007abad183e22c469ff967/win32/x64/system-setup/CursorSetup-x64-3.32.23.exe",
+        "fileName": "CursorSetup-x64-3.32.23.exe",
         "installerType": "inno",
         "silentArgs": [
           "/VERYSILENT",
@@ -1756,7 +1756,7 @@
           "/NORESTART",
           "/SP-"
         ],
-        "sha256": "51510c0ed10155ff3afb07e15eb66ddf2b41bc341d368c2061667fb23a8cd1cd"
+        "sha256": "b1f7d9aa6a186c42f81f9e8a414d203c4095b2f4d190f84700347fc9f7971812"
       }
     },
     {
@@ -1842,9 +1842,9 @@
       },
       "tab": "free",
       "release": {
-        "version": "9.9.5",
-        "url": "https://sourceforge.net/projects/crystaldiskinfo/files/9.9.5/CrystalDiskInfo9_9_5.exe/download",
-        "fileName": "crystaldiskinfo-9.9.5.exe",
+        "version": "9.9.4",
+        "url": "https://sourceforge.net/projects/crystaldiskinfo/files/9.9.4/CrystalDiskInfo9_9_4.exe/download",
+        "fileName": "crystaldiskinfo-9.9.4.exe",
         "installerType": "inno",
         "silentArgs": [
           "/VERYSILENT",
@@ -1852,7 +1852,7 @@
           "/NORESTART",
           "/SP-"
         ],
-        "sha256": "17cf38131d89003c666d499ccb62b5b9418b0127d7f362aeefeaa048481a8912"
+        "sha256": "248d99fc43041e6c9c486beaae3e38e7fb864d8787b31f24d7634e0032952333"
       }
     },
     {
@@ -1896,14 +1896,14 @@
       },
       "tab": "free",
       "release": {
-        "version": "18.1.5.3",
-        "url": "https://www.wagnardsoft.com/DDU/download/DDU%20v18.1.5.3_setup.exe",
-        "fileName": "DDU v18.1.5.3_setup.exe",
+        "version": "18.1.5.2",
+        "url": "https://www.wagnardsoft.com/DDU/download/DDU%20v18.1.5.2_setup.exe",
+        "fileName": "DDU v18.1.5.2_setup.exe",
         "installerType": "nullsoft",
         "silentArgs": [
           "/S"
         ],
-        "sha256": "1e854c00aa7086a85559551abbfb8f0f3ebbb88a1c6126c6e7a1d0a61f25c0a1"
+        "sha256": "5454a3e210052ebf8f350ae235820a0e2b129cf275dd318903cede0b7a50f031"
       }
     },
     {
@@ -1948,9 +1948,9 @@
       },
       "tab": "free",
       "release": {
-        "version": "3.02",
-        "url": "https://download.cpuid.com/cpu-z/cpu-z_3.02-en.exe",
-        "fileName": "cpu-z_3.02-en.exe",
+        "version": "3.01",
+        "url": "https://download.cpuid.com/cpu-z/cpu-z_3.01-en.exe",
+        "fileName": "cpu-z_3.01-en.exe",
         "installerType": "inno",
         "silentArgs": [
           "/VERYSILENT",
@@ -1958,7 +1958,7 @@
           "/NORESTART",
           "/SP-"
         ],
-        "sha256": "7109edaeffddd39b75d170d5465263185cc80103f37f49065709e91ddcecee8d"
+        "sha256": "74ab9b1c24fb223d0a5c23e2e444b6cbba7d0c6882cc4bf389e3f88bfca37490"
       }
     },
     {
@@ -2024,15 +2024,15 @@
       },
       "tab": "free",
       "release": {
-        "version": "0.102.3101",
-        "url": "https://github.com/microsoft/PowerToys/releases/download/v0.102.3101/PowerToysSetup-0.102.3101.0-x64.exe",
-        "fileName": "PowerToysSetup-0.102.3101.0-x64.exe",
+        "version": "0.102.3001",
+        "url": "https://github.com/microsoft/PowerToys/releases/download/v0.102.3001/PowerToysSetup-0.102.3001.0-x64.exe",
+        "fileName": "PowerToysSetup-0.102.3001.0-x64.exe",
         "installerType": "burn",
         "silentArgs": [
           "/quiet",
           "/norestart"
         ],
-        "sha256": "f1d24a49346167322eb64a2458bd82810519920d1da4c0aeb1788e54c345d142"
+        "sha256": "3fb386e628296d6f960f8efc92b47fafa9e29c915c5efd774255a95190dcc87d"
       }
     },
     {
@@ -2050,9 +2050,9 @@
       },
       "tab": "free",
       "release": {
-        "version": "6.3.0.0",
-        "url": "https://github.com/BCUninstaller/Bulk-Crap-Uninstaller/releases/download/v6.3/BCUninstaller_6.3.0_setup.exe",
-        "fileName": "BCUninstaller_6.3.0_setup.exe",
+        "version": "6.2",
+        "url": "https://github.com/BCUninstaller/Bulk-Crap-Uninstaller/releases/download/v6.2/BCUninstaller_6.2.0_setup.exe",
+        "fileName": "BCUninstaller_6.2.0_setup.exe",
         "installerType": "inno",
         "silentArgs": [
           "/VERYSILENT",
@@ -2060,7 +2060,7 @@
           "/NORESTART",
           "/SP-"
         ],
-        "sha256": "d89c81f4dd029b4862fc6261262a4a9851a6948827af3e55d54e9a8c53b13d88"
+        "sha256": "f0a28736925efb89146a1259ecdd08904a92d2d8ee42a3aed1f9b3ccbf0cd28a"
       }
     },
     {
@@ -2123,9 +2123,9 @@
       },
       "tab": "free",
       "release": {
-        "version": "4.34",
-        "url": "https://diskanalyzer.com/files/wiztree_4_34_setup.exe",
-        "fileName": "wiztree_4_34_setup.exe",
+        "version": "4.32",
+        "url": "https://diskanalyzer.com/files/wiztree_4_32_setup.exe",
+        "fileName": "wiztree_4_32_setup.exe",
         "installerType": "inno",
         "silentArgs": [
           "/VERYSILENT",
@@ -2133,7 +2133,7 @@
           "/NORESTART",
           "/SP-"
         ],
-        "sha256": "77e75b83b59673a49dc88ba60471776df3646baee30a82453db01ff6ad83ef2c"
+        "sha256": "4faa680fc5dcc3a4c00fe56d7570a123044fcc1cf513289e33019ef879a659df"
       }
     },
     {
@@ -2152,12 +2152,12 @@
       },
       "tab": "free",
       "release": {
-        "version": "1.1.18",
-        "url": "https://github.com/ventoy/Ventoy/releases/download/v1.1.18/ventoy-1.1.18-windows.zip",
-        "fileName": "ventoy-1.1.18-windows.zip",
+        "version": "1.1.16",
+        "url": "https://github.com/ventoy/Ventoy/releases/download/v1.1.16/ventoy-1.1.16-windows.zip",
+        "fileName": "ventoy-1.1.16-windows.zip",
         "installerType": "zip",
         "silentArgs": null,
-        "sha256": "082c478e8c432e1ac653899fcf50e3a4077a2851bc6112b5ddd30545962164a9"
+        "sha256": "7db5b3a1e23af39d0a648843c263eb5cf51493ccbf2a38c6a4315db80a4f9b58"
       }
     },
     {
@@ -2174,9 +2174,9 @@
       },
       "tab": "free",
       "release": {
-        "version": "11.4.0",
-        "url": "https://github.com/peazip/PeaZip/releases/download/11.4.0/peazip-11.4.0.WIN64.exe",
-        "fileName": "peazip-11.4.0.WIN64.exe",
+        "version": "11.3.0",
+        "url": "https://github.com/peazip/PeaZip/releases/download/11.3.0/peazip-11.3.0.WIN64.exe",
+        "fileName": "peazip-11.3.0.WIN64.exe",
         "installerType": "inno",
         "silentArgs": [
           "/VERYSILENT",
@@ -2184,7 +2184,7 @@
           "/NORESTART",
           "/SP-"
         ],
-        "sha256": "7c7e70f4bb64b0f8e6f088c33bb14d7791d9a7c1a762d062f3bfec1bbb8ac9d3"
+        "sha256": "cb52763da39ef44f6b8ce3619eb76817aa8b2e4c3518c406dc5cc2857bcaeb76"
       }
     },
     {
@@ -2338,14 +2338,14 @@
       },
       "tab": "free",
       "release": {
-        "version": "4.5.28.3936",
-        "url": "https://github.com/rainmeter/rainmeter/releases/download/v4.5.28.3936/Rainmeter-4.5.28.exe",
-        "fileName": "Rainmeter-4.5.28.exe",
+        "version": "4.5.27.3934",
+        "url": "https://github.com/rainmeter/rainmeter/releases/download/v4.5.27.3934/Rainmeter-4.5.27.exe",
+        "fileName": "Rainmeter-4.5.27.exe",
         "installerType": "nullsoft",
         "silentArgs": [
           "/S"
         ],
-        "sha256": "de6e010f8c28882bc28dcd8f319c899f34dfddec51e1e4dd4e7a23f68ebfe14d"
+        "sha256": "1c10c8dae65f7e333dbc2eca88af2951c7bfd6647ec72f97673bf102a1c9619b"
       }
     },
     {
@@ -2381,15 +2381,15 @@
       },
       "tab": "free",
       "release": {
-        "version": "4.4.198",
-        "url": "https://github.com/Open-Shell/Open-Shell-Menu/releases/download/v4.4.198/OpenShellSetup_4_4_198.exe",
-        "fileName": "OpenShellSetup_4_4_198.exe",
+        "version": "4.4.196",
+        "url": "https://github.com/Open-Shell/Open-Shell-Menu/releases/download/v4.4.196/OpenShellSetup_4_4_196.exe",
+        "fileName": "OpenShellSetup_4_4_196.exe",
         "installerType": "exe",
         "silentArgs": [
           "/quiet",
           "/norestart"
         ],
-        "sha256": "a4d2d4459de55b5e962ba2a14f7bb794170511649138173dfa72949837b48c3f"
+        "sha256": "5a8c5afac76973dd0c26b423ede8453813a01953c28f46b640549f7f2e9ae443"
       }
     },
     {
@@ -2428,14 +2428,14 @@
       },
       "tab": "free",
       "release": {
-        "version": "33.0.3",
-        "url": "https://github.com/obsproject/obs-studio/releases/download/33.0.3/OBS-Studio-33.0.3-Windows-x64-Installer.exe",
-        "fileName": "OBS-Studio-33.0.3-Windows-x64-Installer.exe",
+        "version": "33.0.1",
+        "url": "https://github.com/obsproject/obs-studio/releases/download/33.0.1/OBS-Studio-33.0.1-Windows-x64-Installer.exe",
+        "fileName": "OBS-Studio-33.0.1-Windows-x64-Installer.exe",
         "installerType": "nullsoft",
         "silentArgs": [
           "/S"
         ],
-        "sha256": "700be33c01468c2a1e43820bbcc49ba914f570f0f82250022bb680fba43b2a67"
+        "sha256": "37ecde4d9a28e8aeeb07623c8469b5d558eb264e02ccf435bb859891c401758b"
       }
     },
     {
@@ -2452,9 +2452,9 @@
       },
       "tab": "free",
       "release": {
-        "version": "20.2.0",
-        "url": "https://files2.codecguide.com/K-Lite_Codec_Pack_2020_Standard.exe",
-        "fileName": "K-Lite_Codec_Pack_2020_Standard.exe",
+        "version": "20.1.0",
+        "url": "https://files2.codecguide.com/K-Lite_Codec_Pack_2010_Standard.exe",
+        "fileName": "K-Lite_Codec_Pack_2010_Standard.exe",
         "installerType": "inno",
         "silentArgs": [
           "/VERYSILENT",
@@ -2530,7 +2530,7 @@
       },
       "tab": "free",
       "release": {
-        "version": "4.0.2.263060742",
+        "version": "4.0.2",
         "url": "https://github.com/audacity/audacity/releases/download/Audacity-4.0.2/audacity-win-4.0.2-x86_64.msi",
         "fileName": "audacity-win-4.0.2-x86_64.msi",
         "installerType": "wix",
@@ -2576,9 +2576,9 @@
       },
       "tab": "free",
       "release": {
-        "version": "22.5.0",
-        "url": "https://github.com/ShareX/ShareX/releases/download/v22.5.0/ShareX-22.5.0-setup-x64.exe",
-        "fileName": "ShareX-22.5.0-setup-x64.exe",
+        "version": "22.4.0",
+        "url": "https://github.com/ShareX/ShareX/releases/download/v22.4.0/ShareX-22.4.0-setup-x64.exe",
+        "fileName": "ShareX-22.4.0-setup-x64.exe",
         "installerType": "inno",
         "silentArgs": [
           "/VERYSILENT",
@@ -2586,7 +2586,7 @@
           "/NORESTART",
           "/SP-"
         ],
-        "sha256": "0ac699fde6d29c53ec135864509a7b802fa2e9004484f34165095e5a744d4c0f"
+        "sha256": "5fac6ee58600976586d706f164b0f8a992fff7679bf2724a1f678c4a63894a8e"
       }
     },
     {
@@ -2603,9 +2603,9 @@
       },
       "tab": "free",
       "release": {
-        "version": "1.3.328",
-        "url": "https://github.com/greenshot/greenshot/releases/download/v1.3.328/Greenshot-INSTALLER-1.3.328-RELEASE.exe",
-        "fileName": "Greenshot-INSTALLER-1.3.328-RELEASE.exe",
+        "version": "1.3.323",
+        "url": "https://github.com/greenshot/greenshot/releases/download/v1.3.323/Greenshot-INSTALLER-1.3.323-RELEASE.exe",
+        "fileName": "Greenshot-INSTALLER-1.3.323-RELEASE.exe",
         "installerType": "inno",
         "silentArgs": [
           "/VERYSILENT",
@@ -2613,7 +2613,7 @@
           "/NORESTART",
           "/SP-"
         ],
-        "sha256": "5d6ec298fb30c010351c100d85dec0fa6f2188833f2bc8edf594d785d9aa478a"
+        "sha256": "5ee8bdc558c0b54f07c656bf0ab802e4d835b190e63fbaeb07fb12f6bd09975c"
       }
     },
     {
@@ -2630,9 +2630,9 @@
       },
       "tab": "free",
       "release": {
-        "version": "26.11.15",
-        "url": "https://github.com/mltframework/shotcut/releases/download/v26.11.15/shotcut-win64-26.11.15.exe",
-        "fileName": "shotcut-win64-26.11.15.exe",
+        "version": "26.9.27",
+        "url": "https://github.com/mltframework/shotcut/releases/download/v26.9.27/shotcut-win64-26.9.27.exe",
+        "fileName": "shotcut-win64-26.9.27.exe",
         "installerType": "inno",
         "silentArgs": [
           "/VERYSILENT",
@@ -2640,7 +2640,7 @@
           "/NORESTART",
           "/SP-"
         ],
-        "sha256": "f440b9b9aa9e92040683d43094502f6dcfa8ff4800fb80299f9402d1ac0df624"
+        "sha256": "77e1ee1f713d92bdbaff23266f416e33cde3d367f7ef518b1841ddc961d05af9"
       }
     },
     {
@@ -2782,11 +2782,11 @@
       },
       "tab": "free",
       "release": {
-        "version": "4.6.6",
-        "url": "https://ftp.nluug.nl/pub/games/PC/guru3d/afterburner/[Guru3D]-MSIAfterburnerSetup466Build16757.zip",
-        "fileName": "[Guru3D]-MSIAfterburnerSetup466Build16757.zip",
+        "version": "4.6.5",
+        "url": "https://download-eu2.guru3d.com/afterburner/[Guru3D.com]-MSIAfterburnerSetup465.zip",
+        "fileName": "[Guru3D.com]-MSIAfterburnerSetup465.zip",
         "installerType": "nullsoft",
-        "archiveEntry": "MSIAfterburnerSetup466.exe",
+        "archiveEntry": "MSIAfterburnerSetup465.exe",
         "silentArgs": [
           "/S"
         ],
@@ -2880,14 +2880,14 @@
       },
       "tab": "free",
       "release": {
-        "version": "2.4.8",
-        "url": "https://github.com/agalwood/Motrix/releases/download/v2.4.8/Motrix-Setup-2.4.8.exe",
-        "fileName": "Motrix-Setup-2.4.8.exe",
+        "version": "2.4.7",
+        "url": "https://github.com/agalwood/Motrix/releases/download/v2.4.7/Motrix-Setup-2.4.7.exe",
+        "fileName": "Motrix-Setup-2.4.7.exe",
         "installerType": "nullsoft",
         "silentArgs": [
           "/S"
         ],
-        "sha256": "b67db0ba78c17eab14121f1421ca00840dc981ea7770a56137a173ba08a38a4a"
+        "sha256": "7c421d2e1618a508355dff5e199dd2d8127b61af89a932fcab99feeed3635cc5"
       }
     },
     {
@@ -3364,9 +3364,9 @@
       },
       "tab": "free",
       "release": {
-        "version": "3.2.8.0",
-        "url": "https://download.gimp.org/gimp/v3.2/windows/gimp-3.2.8-setup.exe",
-        "fileName": "gimp-3.2.8-setup.exe",
+        "version": "3.2.6.0",
+        "url": "https://download.gimp.org/gimp/v3.2/windows/gimp-3.2.6-setup.exe",
+        "fileName": "gimp-3.2.6-setup.exe",
         "installerType": "inno",
         "silentArgs": [
           "/VERYSILENT",
@@ -3374,7 +3374,7 @@
           "/NORESTART",
           "/SP-"
         ],
-        "sha256": "1d78874295661d791eaf149982e9b3564888631ea29186da5ff99e8114020a5b"
+        "sha256": "9337cccbc01d4098ee7a3dab215b3afbe6ece99c5287c92441d6f12cf541ebca"
       }
     },
     {
@@ -3437,12 +3437,12 @@
       },
       "tab": "free",
       "release": {
-        "version": "5.3.0",
-        "url": "https://download.blender.org/release/Blender5.3/blender-5.3.0-windows-x64.msi",
-        "fileName": "blender-5.3.0-windows-x64.msi",
+        "version": "5.2.3",
+        "url": "https://download.blender.org/release/Blender5.2/blender-5.2.3-windows-x64.msi",
+        "fileName": "blender-5.2.3-windows-x64.msi",
         "installerType": "wix",
         "silentArgs": null,
-        "sha256": "3ff4ec8a488be1148aa2bdb2cb229be21b8050e75931da617934cac254dd726c"
+        "sha256": "a103d4ece8d9acffd2a95c9d8860355b1f209977cc983b4a3d1e1cfb441c8605"
       }
     },
     {
@@ -3533,14 +3533,14 @@
       },
       "tab": "free",
       "release": {
-        "version": "2.15.0",
-        "url": "https://github.com/upscayl/upscayl/releases/download/v2.15.0/upscayl-2.15.0-win.exe",
-        "fileName": "upscayl-2.15.0-win.exe",
+        "version": "2.11.0",
+        "url": "https://github.com/upscayl/upscayl/releases/download/v2.11.0/upscayl-2.11.0-win.exe",
+        "fileName": "upscayl-2.11.0-win.exe",
         "installerType": "nullsoft",
         "silentArgs": [
           "/S"
         ],
-        "sha256": "5dd7f58abafae2907fede489324a074cb6959a93c5714f3d0609650ab942ff3c"
+        "sha256": "8b715b2bbd7d3edd8e8dbcd3a662ea5ed7427fbab23a5e86605068c88e836258"
       }
     },
     {
@@ -3581,12 +3581,12 @@
       },
       "tab": "free",
       "release": {
-        "version": "126.12.8",
-        "url": "https://desktop.figma.com/win/build/Figma-126.12.8.msi",
-        "fileName": "Figma-126.12.8.msi",
+        "version": "126.12.7",
+        "url": "https://desktop.figma.com/win/build/Figma-126.12.7.msi",
+        "fileName": "Figma-126.12.7.msi",
         "installerType": "wix",
         "silentArgs": null,
-        "sha256": "149c19fefed13d94b3f478c8c6b852c0a6fc1043d7fd8cdd2bbf55fc8b8038bf"
+        "sha256": "b3ff5d6afc7f79750d941f2a7074e67a6d0e3b16270eeefcde252c3e137792c6"
       }
     },
     {
@@ -3627,12 +3627,12 @@
       },
       "tab": "free",
       "release": {
-        "version": "2.8.0",
-        "url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-x64.msi",
-        "fileName": "KeePassXC-2.8.0-x64.msi",
+        "version": "2.7.11",
+        "url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.7.11/KeePassXC-2.7.11-Win64.msi",
+        "fileName": "KeePassXC-2.7.11-Win64.msi",
         "installerType": "wix",
         "silentArgs": null,
-        "sha256": "4f105af5ba780428718c8be5614cf95deceed5cb3b474a9bd624c5df81cec6e5"
+        "sha256": "74abea9e12282cc2b0feb51ebc6db65299eb4ef0086e89cfad8dcaafc94a6f67"
       }
     },
     {
@@ -3720,12 +3720,12 @@
       },
       "tab": "free",
       "release": {
-        "version": "1.26.31",
-        "url": "https://github.com/veracrypt/VeraCrypt/releases/download/VeraCrypt_1.26.31/VeraCrypt_Setup_x64_1.26.31.msi",
-        "fileName": "VeraCrypt_Setup_x64_1.26.31.msi",
+        "version": "1.26.24",
+        "url": "https://launchpad.net/veracrypt/trunk/1.26.24/+download/VeraCrypt_Setup_x64_1.26.24.msi",
+        "fileName": "VeraCrypt_Setup_x64_1.26.24.msi",
         "installerType": "wix",
         "silentArgs": null,
-        "sha256": "6b0dbcc1d6910ec9f045689dd29172b4ae825b5fdcdae1a2d5f1e5b692782265"
+        "sha256": "48184a29db24a88acef0a0ab079230676cfdf1a8f2c87cbd42188952496b54da"
       }
     },
     {
@@ -3815,15 +3815,15 @@
       },
       "tab": "free",
       "release": {
-        "version": "8.0.34",
-        "url": "https://download.microsoft.com/download/f5126c7f-c450-4883-a6ac-db5a8625bd16/3a6bc153-80ae-4859-80d1-3f251d2485e0/windowsdesktop-runtime-8.0.34-win-x64.exe",
-        "fileName": "windowsdesktop-runtime-8.0.34-win-x64.exe",
+        "version": "8.0.33",
+        "url": "https://download.microsoft.com/download/9d8b4560-78de-40b0-91f9-d0a48dda818b/2317f3da-b666-45ac-baa4-72da1586d33c/windowsdesktop-runtime-8.0.33-win-x64.exe",
+        "fileName": "windowsdesktop-runtime-8.0.33-win-x64.exe",
         "installerType": "burn",
         "silentArgs": [
           "/quiet",
           "/norestart"
         ],
-        "sha256": "37aa8a02acc1973ddd7e3de993a02007ccef26b48fa35b09d087fa8ab4602795"
+        "sha256": "4de14de0b327e801d7a691cb1afc8a00db5313a698ef53b979fc6f84fce631de"
       }
     },
     {
@@ -3840,12 +3840,12 @@
       },
       "tab": "free",
       "release": {
-        "version": "21.0.13.102",
-        "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.13.1+2/OpenJDK21U-jre_x64_windows_hotspot_21.0.13.1_2.msi",
-        "fileName": "OpenJDK21U-jre_x64_windows_hotspot_21.0.13.1_2.msi",
+        "version": "21.0.13.9",
+        "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.13+9/OpenJDK21U-jre_x64_windows_hotspot_21.0.13_9.msi",
+        "fileName": "OpenJDK21U-jre_x64_windows_hotspot_21.0.13_9.msi",
         "installerType": "wix",
         "silentArgs": null,
-        "sha256": "edd761b200d7896fc40382bc14c3e077c3d4d3011682157d4db6f487e2bce081"
+        "sha256": "6a85618938fb3a1419455447a9250e15480da1d31fc5b399eb15212a905d50dc"
       }
     },
     {
@@ -3863,14 +3863,14 @@
       },
       "tab": "games",
       "release": {
-        "version": "5.22.166.1003",
-        "url": "https://ak-build.bluestacks.com/public/app-player/windows/nxt/5.22.166.1003/e0cbf0a49445273dc3c94ced970fd7d4/FullInstaller/x64/BlueStacksFullInstaller_5.22.166.1003_amd64_native.exe",
-        "fileName": "BlueStacksFullInstaller_5.22.166.1003_amd64_native.exe",
+        "version": "5.22.150.1014",
+        "url": "https://ak-build.bluestacks.com/public/app-player/windows/nxt/5.22.150.1014/c6b85b9680fe708a143d721bdc7dd4e3/FullInstaller/x64/BlueStacksFullInstaller_5.22.150.1014_amd64_native.exe",
+        "fileName": "BlueStacksFullInstaller_5.22.150.1014_amd64_native.exe",
         "installerType": "exe",
         "silentArgs": [
           "-s"
         ],
-        "sha256": "dbe8b99d3d06f520865d7add1c8651b4841d55bef07fb04c9f2d025263adcab7"
+        "sha256": "5ad80b2b1d63095d593d81f364247cbd14b2b1acd266218b62303388375e5da7"
       }
     },
     {
@@ -3916,7 +3916,7 @@
         "version": "6.0.2",
         "build": "2026-08-12|6102432|\"5cebb5b671a423443563bbd50f9b151f\"",
         "url": "https://api.mumuplayer.com/api/dl/win?channel=gw-overseas12",
-        "fileName": "MuMu_6.0.2_13TAr0AC.exe",
+        "fileName": "MuMu_6.0.2_141hqKKC.exe",
         "installerType": "exe",
         "silentArgs": null,
         "sha256": null,
@@ -4147,13 +4147,13 @@
       },
       "tab": "games",
       "release": {
-        "version": "2026-11-30",
+        "version": "2026-12-01",
         "url": "https://github.com/Vita3K/Vita3K/releases/download/continuous/windows-latest.zip",
         "fileName": "windows-latest.zip",
         "installerType": "zip",
         "silentArgs": null,
         "sha256": null,
-        "size": 38289550
+        "size": 38320271
       }
     },
     {
@@ -4463,7 +4463,6 @@
         "en": "Apply ISO/WIM images to another drive without USB, clean up Windows. Open source."
       },
       "tab": "windows",
-      "launch": "Dism++x64.exe",
       "release": {
         "version": "10.1.1002.2",
         "url": "https://github.com/Chuyu-Team/Dism-Multi-language/releases/download/v10.1.1002.2/Dism++10.1.1002.1B.zip",
@@ -4471,7 +4470,8 @@
         "installerType": "zip",
         "silentArgs": null,
         "sha256": "5bbab96d60704854efd8246a7d9371688b9102261544827fc8884126d70bcb3b"
-      }
+      },
+      "launch": "Dism++x64.exe"
     }
   ]
 }
