@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-04T01:44:18.631Z",
+  "generatedAt": "2026-12-05T08:46:46.010Z",
   "tabs": [
     {
       "id": "free",
@@ -720,9 +720,9 @@
       },
       "tab": "free",
       "release": {
-        "version": "7.4.7",
-        "url": "https://github.com/telegramdesktop/tdesktop/releases/download/v7.4.7/td-setup-win-x64-7.4.7.exe",
-        "fileName": "td-setup-win-x64-7.4.7.exe",
+        "version": "7.5.1",
+        "url": "https://github.com/telegramdesktop/tdesktop/releases/download/v7.5.1/td-setup-win-x64-7.5.1.exe",
+        "fileName": "td-setup-win-x64-7.5.1.exe",
         "installerType": "inno",
         "silentArgs": [
           "/VERYSILENT",
@@ -730,7 +730,7 @@
           "/NORESTART",
           "/SP-"
         ],
-        "sha256": "8a58bbbfc1eb6497e5c1fd62d1b7c9e6856de1533aba6f72790a5b057612a378"
+        "sha256": "11e4df4e5efbaa05808f755be15717d22c8c09551bb270ed31d8a87dd2982336"
       }
     },
     {
@@ -1211,12 +1211,12 @@
       },
       "tab": "free",
       "release": {
-        "version": "9.19.0",
-        "url": "https://download.calibre-ebook.com/9.19.0/calibre-64bit-9.19.0.msi",
-        "fileName": "calibre-64bit-9.19.0.msi",
+        "version": "9.20.0",
+        "url": "https://download.calibre-ebook.com/9.20.0/calibre-64bit-9.20.0.msi",
+        "fileName": "calibre-64bit-9.20.0.msi",
         "installerType": "wix",
         "silentArgs": null,
-        "sha256": "241193d5045bdcbc3e7ec000c22ede0b5da1fd2e91e83fa0b17f0e1f67174480"
+        "sha256": "bfc1e32611813f39241e297ad90c174cf80b27cda0003cbde904dbd19e20ca3b"
       }
     },
     {
@@ -1233,14 +1233,14 @@
       },
       "tab": "free",
       "release": {
-        "version": "10.0.8",
-        "url": "https://download.zotero.org/client/release/10.0.8/Zotero-10.0.8_x64_setup.exe",
-        "fileName": "Zotero-10.0.8_x64_setup.exe",
+        "version": "10.0.10",
+        "url": "https://download.zotero.org/client/release/10.0.10/Zotero-10.0.10_x64_setup.exe",
+        "fileName": "Zotero-10.0.10_x64_setup.exe",
         "installerType": "nullsoft",
         "silentArgs": [
           "/S"
         ],
-        "sha256": "1ba5d091fd24b50db1159c71650f55303d99c82e66494dc09eddab76a4179d73"
+        "sha256": "e26f719abf1d6a2eecd37cd9dad65e42430773c28a76ebe33a1b4ca0b789471e"
       }
     },
     {
@@ -1492,12 +1492,12 @@
       },
       "tab": "free",
       "release": {
-        "version": "3.7.1",
-        "url": "https://desktop.githubusercontent.com/releases/3.7.1-534cde99/GitHubDesktopSetup-x64.msi",
+        "version": "3.7.2",
+        "url": "https://desktop.githubusercontent.com/releases/3.7.2-c8f8c5f2/GitHubDesktopSetup-x64.msi",
         "fileName": "GitHubDesktopSetup-x64.msi",
         "installerType": "wix",
         "silentArgs": null,
-        "sha256": "75aa838ab0956a5c28e4f34a3bfee26d5e7eed115000146513766c2d1a2f06a1"
+        "sha256": "0eff41bcee2223b921731dfccb3ab40ddfbcf3237976c40b9bc08c3081c72539"
       }
     },
     {
@@ -1605,14 +1605,14 @@
       },
       "tab": "free",
       "release": {
-        "version": "12.39.5",
-        "url": "https://dl.pstmn.io/download/version/12.39.5/windows_64",
+        "version": "12.39.6",
+        "url": "https://dl.pstmn.io/download/version/12.39.6/windows_64",
         "fileName": "windows_64.exe",
         "installerType": "exe",
         "silentArgs": [
           "--silent"
         ],
-        "sha256": "954e7a72cff21869a671ce13fa0d695b1a9e7aedb6bbe029f481a87c4eebc415"
+        "sha256": "8a690f132eec1f02a536c9a3fa6aefe216084a46a7e19859ffc0552e8403d607"
       }
     },
     {
@@ -1746,9 +1746,9 @@
       },
       "tab": "free",
       "release": {
-        "version": "3.32.25",
-        "url": "https://downloads.cursor.com/production/d3b7354f6e7809088c6623719f50cfbdf33a048f/win32/x64/system-setup/CursorSetup-x64-3.32.25.exe",
-        "fileName": "CursorSetup-x64-3.32.25.exe",
+        "version": "3.33.23",
+        "url": "https://downloads.cursor.com/production/2e11a4762cfadb754c867325465bb36973a214ed/win32/x64/system-setup/CursorSetup-x64-3.33.23.exe",
+        "fileName": "CursorSetup-x64-3.33.23.exe",
         "installerType": "inno",
         "silentArgs": [
           "/VERYSILENT",
@@ -1756,7 +1756,7 @@
           "/NORESTART",
           "/SP-"
         ],
-        "sha256": "477af1b08beb0316e28bc078e13b4eb1f533911cd316f0572655e8a65b614b33"
+        "sha256": "54a6c18c28776d4a48d104c2376ef2038ba7d8aa6d2c2f114b7dc792f5de6dad"
       }
     },
     {
@@ -2961,13 +2961,13 @@
       "tab": "licensed",
       "release": {
         "version": "Creative Cloud",
-        "build": "3389608",
+        "build": "3389984",
         "url": "https://prod-rel-ffc-ccm.oobesaas.adobe.com/adobe-ffc-external/core/v1/wam/download?sapCode=KCCC&wamFeature=nuj-live",
         "fileName": "Creative_Cloud_Set-Up.exe",
         "installerType": "exe",
         "silentArgs": null,
         "sha256": null,
-        "size": 3389608
+        "size": 3389984
       }
     },
     {
@@ -3118,14 +3118,14 @@
       },
       "tab": "licensed",
       "release": {
-        "version": "2.24.0",
-        "url": "https://cdn.fork.dev/win/Fork-2.24.0.exe",
-        "fileName": "Fork-2.24.0.exe",
+        "version": "2.25.0",
+        "url": "https://cdn.fork.dev/win/Fork-2.25.0.exe",
+        "fileName": "Fork-2.25.0.exe",
         "installerType": "exe",
         "silentArgs": [
           "--silent"
         ],
-        "sha256": "49f861a587a8d7c5d56e2ef0c38afcfb52b5d4b469e640314f941a681d83899f"
+        "sha256": "2aaa0595958b7c17fb98298fe19ce9892856f44e03744121ec35d497a2761ce9"
       }
     },
     {
@@ -3340,7 +3340,7 @@
       },
       "tab": "games",
       "release": {
-        "version": "2.11.3",
+        "version": "2.11.4",
         "url": "https://faceit-client.faceit-cdn.net/release/FACEIT-setup-latest.exe",
         "fileName": "FACEIT-setup-latest.exe",
         "installerType": "exe",
@@ -3916,7 +3916,7 @@
         "version": "6.0.2",
         "build": "2026-08-12|6102432|\"5cebb5b671a423443563bbd50f9b151f\"",
         "url": "https://api.mumuplayer.com/api/dl/win?channel=gw-overseas12",
-        "fileName": "MuMu_6.0.2_14f63W3C.exe",
+        "fileName": "MuMu_6.0.2_14mEWxHC.exe",
         "installerType": "exe",
         "silentArgs": null,
         "sha256": null,
@@ -3964,14 +3964,14 @@
       },
       "tab": "games",
       "release": {
-        "version": "2026-11-11",
-        "build": "2026-11-11|139060480|\"6af4252c-849e500\"",
+        "version": "2026-11-10",
+        "build": "2026-11-10|138403072|\"6af2b5d8-83fdd00\"",
         "url": "https://www.memuplay.com/download-en.php?file_name=Download-MEmu-Setup&from=official_release",
         "fileName": "MEmu-Setup.exe",
         "installerType": "exe",
         "silentArgs": null,
         "sha256": null,
-        "size": 139060480
+        "size": 138403072
       }
     },
     {
@@ -4147,13 +4147,13 @@
       },
       "tab": "games",
       "release": {
-        "version": "2026-12-04",
+        "version": "2026-12-05",
         "url": "https://github.com/Vita3K/Vita3K/releases/download/continuous/windows-latest.zip",
         "fileName": "windows-latest.zip",
         "installerType": "zip",
         "silentArgs": null,
         "sha256": null,
-        "size": 38435067
+        "size": 38433984
       }
     },
     {
