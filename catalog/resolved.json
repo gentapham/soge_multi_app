@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-05T08:46:46.010Z",
+  "generatedAt": "2026-12-06T08:31:16.787Z",
   "tabs": [
     {
       "id": "free",
@@ -454,8 +454,8 @@
       },
       "tab": "free",
       "release": {
-        "version": "1.25b",
-        "url": "https://github.com/zen-browser/desktop/releases/download/1.25b/zen.installer.exe",
+        "version": "1.25.1b",
+        "url": "https://github.com/zen-browser/desktop/releases/download/1.25.1b/zen.installer.exe",
         "fileName": "zen.installer.exe",
         "installerType": "nullsoft",
         "silentArgs": [
@@ -463,7 +463,7 @@
           "/PreventRebootRequired=true",
           "/DesktopShortcut=false"
         ],
-        "sha256": "0807cb6f59860b8f827d49848b406e5b874116fa95985848bef8a4e8ad948732"
+        "sha256": "ac226b7cf93a8bd4fe428b478a30ef3bdf0885c441fe70f46a3641d3e490476a"
       }
     },
     {
@@ -1653,9 +1653,9 @@
       },
       "tab": "free",
       "release": {
-        "version": "12.22.0.7382",
-        "url": "https://github.com/HeidiSQL/HeidiSQL/releases/download/v12.22/HeidiSQL_12.22.0.7382_Setup.exe",
-        "fileName": "HeidiSQL_12.22.0.7382_Setup.exe",
+        "version": "12.23.0.7453",
+        "url": "https://github.com/HeidiSQL/HeidiSQL/releases/download/v12.23/HeidiSQL_12.23.0.7453_Setup.exe",
+        "fileName": "HeidiSQL_12.23.0.7453_Setup.exe",
         "installerType": "inno",
         "silentArgs": [
           "/VERYSILENT",
@@ -1663,7 +1663,7 @@
           "/NORESTART",
           "/SP-"
         ],
-        "sha256": "468055814dcedc057821f2692d28cfdde181332265240538b9acb320cae49904"
+        "sha256": "4304ea8a221e37685a2e9b0d000208cddab4c380ec0e316802ab6e247bdb28b8"
       }
     },
     {
@@ -3916,7 +3916,7 @@
         "version": "6.0.2",
         "build": "2026-08-12|6102432|\"5cebb5b671a423443563bbd50f9b151f\"",
         "url": "https://api.mumuplayer.com/api/dl/win?channel=gw-overseas12",
-        "fileName": "MuMu_6.0.2_14mEWxHC.exe",
+        "fileName": "MuMu_6.0.2_14srz8BC.exe",
         "installerType": "exe",
         "silentArgs": null,
         "sha256": null,
@@ -4153,7 +4153,7 @@
         "installerType": "zip",
         "silentArgs": null,
         "sha256": null,
-        "size": 38433984
+        "size": 38441900
       }
     },
     {
@@ -4262,12 +4262,12 @@
       },
       "tab": "games",
       "release": {
-        "version": "0.8.139",
-        "url": "https://github.com/xemu-project/xemu/releases/download/v0.8.139/xemu-win-x86_64-release.zip",
+        "version": "0.8.140",
+        "url": "https://github.com/xemu-project/xemu/releases/download/v0.8.140/xemu-win-x86_64-release.zip",
         "fileName": "xemu-win-x86_64-release.zip",
         "installerType": "zip",
         "silentArgs": null,
-        "sha256": "fbb14dd7ea08120ca9ec99c955758786645af16a5058250553b3b7d7592e8701"
+        "sha256": "16032d96f752ef9c7b7872b5341800914497f0695ec47640fe0c1a404fb2c896"
       }
     },
     {
