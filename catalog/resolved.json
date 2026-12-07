@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-06T08:31:16.787Z",
+  "generatedAt": "2026-12-07T09:25:55.571Z",
   "tabs": [
     {
       "id": "free",
@@ -875,13 +875,13 @@
       },
       "tab": "free",
       "release": {
-        "version": "1.5.3",
-        "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.3/rustdesk-1.5.3-x86_64.msi",
-        "fileName": "rustdesk-1.5.3-x86_64.msi",
+        "version": "1.5.4",
+        "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.4/rustdesk-1.5.4-x86_64.msi",
+        "fileName": "rustdesk-1.5.4-x86_64.msi",
         "installerType": "msi",
         "silentArgs": null,
-        "sha256": "27f6bfb48a93d524860dd7f4a79e349be14b6dc71295746cf132a060ba4869c8",
-        "size": 26734592
+        "sha256": "ed73b724f3e35adadf5c8ec424a03fee88729b37b7553379719a50f2b99c65fd",
+        "size": 26836992
       }
     },
     {
@@ -1308,9 +1308,9 @@
       },
       "tab": "free",
       "release": {
-        "version": "2.56.1",
-        "url": "https://github.com/git-for-windows/git/releases/download/v2.56.1.windows.1/Git-2.56.1-64-bit.exe",
-        "fileName": "Git-2.56.1-64-bit.exe",
+        "version": "2.56.1.2",
+        "url": "https://github.com/git-for-windows/git/releases/download/v2.56.1.windows.2/Git-2.56.1.2-64-bit.exe",
+        "fileName": "Git-2.56.1.2-64-bit.exe",
         "installerType": "inno",
         "silentArgs": [
           "/SP-",
@@ -1318,7 +1318,7 @@
           "/SUPPRESSMSGBOXES",
           "/NORESTART"
         ],
-        "sha256": "c330c72e10b408cc39994bfefdb63542b0d93d21699325c3e0bd874af8a5a559"
+        "sha256": "4666c08263a3d9e2b2631cc27a4b4b4fac67ce9815470b8fe10219dc09bd8b1f"
       }
     },
     {
@@ -1605,14 +1605,14 @@
       },
       "tab": "free",
       "release": {
-        "version": "12.39.6",
-        "url": "https://dl.pstmn.io/download/version/12.39.6/windows_64",
+        "version": "12.40.0",
+        "url": "https://dl.pstmn.io/download/version/12.40.0/windows_64",
         "fileName": "windows_64.exe",
         "installerType": "exe",
         "silentArgs": [
           "--silent"
         ],
-        "sha256": "8a690f132eec1f02a536c9a3fa6aefe216084a46a7e19859ffc0552e8403d607"
+        "sha256": "0e202c650af7cb0d047af1f968720dbf32f60eca778b9956e16a176075a21688"
       }
     },
     {
@@ -2640,7 +2640,7 @@
           "/NORESTART",
           "/SP-"
         ],
-        "sha256": "f440b9b9aa9e92040683d43094502f6dcfa8ff4800fb80299f9402d1ac0df624"
+        "sha256": "52bfec1d9486e7e18e61898a5baddd8cb96476ab8ec95f7342506e1ddf58df4c"
       }
     },
     {
@@ -3035,7 +3035,7 @@
       },
       "tab": "licensed",
       "release": {
-        "version": "5.5.4.0",
+        "version": "5.5.6.0",
         "url": "https://download.revouninstaller.com/download/RevoUninProSetup.exe",
         "fileName": "RevoUninProSetup.exe",
         "installerType": "inno",
@@ -3916,7 +3916,7 @@
         "version": "6.0.2",
         "build": "2026-08-12|6102432|\"5cebb5b671a423443563bbd50f9b151f\"",
         "url": "https://api.mumuplayer.com/api/dl/win?channel=gw-overseas12",
-        "fileName": "MuMu_6.0.2_14srz8BC.exe",
+        "fileName": "MuMu_6.0.2_14yvQK5C.exe",
         "installerType": "exe",
         "silentArgs": null,
         "sha256": null,
@@ -3964,14 +3964,14 @@
       },
       "tab": "games",
       "release": {
-        "version": "2026-11-10",
-        "build": "2026-11-10|138403072|\"6af2b5d8-83fdd00\"",
+        "version": "2026-11-11",
+        "build": "2026-11-11|139060480|\"6af4252c-849e500\"",
         "url": "https://www.memuplay.com/download-en.php?file_name=Download-MEmu-Setup&from=official_release",
         "fileName": "MEmu-Setup.exe",
         "installerType": "exe",
         "silentArgs": null,
         "sha256": null,
-        "size": 138403072
+        "size": 139060480
       }
     },
     {
@@ -4147,13 +4147,13 @@
       },
       "tab": "games",
       "release": {
-        "version": "2026-12-05",
+        "version": "2026-12-06",
         "url": "https://github.com/Vita3K/Vita3K/releases/download/continuous/windows-latest.zip",
         "fileName": "windows-latest.zip",
         "installerType": "zip",
         "silentArgs": null,
         "sha256": null,
-        "size": 38441900
+        "size": 38466652
       }
     },
     {
