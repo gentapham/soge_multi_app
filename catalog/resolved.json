@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-07T09:25:55.571Z",
+  "generatedAt": "2026-12-08T11:38:34.081Z",
   "tabs": [
     {
       "id": "free",
@@ -405,15 +405,15 @@
       },
       "tab": "free",
       "release": {
-        "version": "162.0",
-        "url": "https://download-installer.cdn.mozilla.net/pub/devedition/releases/162.0b1/win64/en-US/Firefox%20Setup%20162.0b1.exe",
-        "fileName": "Firefox Setup 162.0b1.exe",
+        "version": "163.0",
+        "url": "https://download-installer.cdn.mozilla.net/pub/devedition/releases/163.0b1/win64/en-US/Firefox%20Setup%20163.0b1.exe",
+        "fileName": "Firefox Setup 163.0b1.exe",
         "installerType": "nullsoft",
         "silentArgs": [
           "/S",
           "/PreventRebootRequired=true"
         ],
-        "sha256": "21ef04409dd1982dd718ff29913fec3e408059b430be4d38a584b289699eca90"
+        "sha256": "ad5a23e68fdd658f7bc86e85095f217ef99818f75a969ab28f5fe68238353124"
       }
     },
     {
@@ -430,14 +430,14 @@
       },
       "tab": "free",
       "release": {
-        "version": "161.0-1",
-        "url": "https://dl.librewolf.net/librewolf/161.0-1/librewolf-161.0-1-windows-x86_64-setup.exe",
-        "fileName": "librewolf-161.0-1-windows-x86_64-setup.exe",
+        "version": "161.0.1-1",
+        "url": "https://dl.librewolf.net/librewolf/161.0.1-1/librewolf-161.0.1-1-windows-x86_64-setup.exe",
+        "fileName": "librewolf-161.0.1-1-windows-x86_64-setup.exe",
         "installerType": "nullsoft",
         "silentArgs": [
           "/S"
         ],
-        "sha256": "7507bffc68cbcc05fb66f46c8d6f9913193ee6bc7b871333cce6432742400df1"
+        "sha256": "151d3b357610a583998d2514592dbcc06acfe826aee7f0e49e2cd2afb6dd7260"
       }
     },
     {
@@ -748,12 +748,14 @@
       },
       "tab": "free",
       "release": {
-        "version": "1.0.9271",
-        "url": "https://stable.dl2.discordapp.net/distro/app/stable/win/x64/1.0.9271/DiscordSetup.exe",
+        "version": "1.0.9272",
+        "url": "https://stable.dl2.discordapp.net/distro/app/stable/win/x64/1.0.9272/DiscordSetup.exe",
         "fileName": "DiscordSetup.exe",
         "installerType": "exe",
-        "silentArgs": null,
-        "sha256": "1aa17df33192b0fe38d6d7c20873ae568c1af624bc4e7591d1f2600c7ca620a0"
+        "silentArgs": [
+          "--silent"
+        ],
+        "sha256": "931a78b2c43d8b772b07cb9a9e9ffd385db2d97fcbdeb7b03f46ff083682b1d5"
       }
     },
     {
@@ -943,14 +945,14 @@
       },
       "tab": "free",
       "release": {
-        "version": "15.84.6",
-        "url": "https://download.teamviewer.com/download/version_15x/TeamViewer_Setup_x64_15.84.6.exe",
-        "fileName": "TeamViewer_Setup_x64_15.84.6.exe",
+        "version": "15.84.7",
+        "url": "https://download.teamviewer.com/download/version_15x/TeamViewer_Setup_x64_15.84.7.exe",
+        "fileName": "TeamViewer_Setup_x64_15.84.7.exe",
         "installerType": "nullsoft",
         "silentArgs": [
           "/S"
         ],
-        "sha256": "23ae7010975c924f609a75cf65a5a174a7c77329589ab9f46821423e9a0fd886"
+        "sha256": "d615c22deec06a1f217d4336a7283f44d203c85564e97ed45887a83c01e91b94"
       }
     },
     {
@@ -1555,8 +1557,8 @@
       },
       "tab": "free",
       "release": {
-        "version": "4.101.0",
-        "url": "https://desktop.docker.com/win/main/amd64/247714/Docker%20Desktop%20Installer.exe",
+        "version": "4.102.0",
+        "url": "https://desktop.docker.com/win/main/amd64/247973/Docker%20Desktop%20Installer.exe",
         "fileName": "Docker Desktop Installer.exe",
         "installerType": "exe",
         "silentArgs": [
@@ -1605,14 +1607,14 @@
       },
       "tab": "free",
       "release": {
-        "version": "12.40.0",
-        "url": "https://dl.pstmn.io/download/version/12.40.0/windows_64",
+        "version": "12.40.1",
+        "url": "https://dl.pstmn.io/download/version/12.40.1/windows_64",
         "fileName": "windows_64.exe",
         "installerType": "exe",
         "silentArgs": [
           "--silent"
         ],
-        "sha256": "0e202c650af7cb0d047af1f968720dbf32f60eca778b9956e16a176075a21688"
+        "sha256": "0f506d7f68166990c7e03cbabce45e1dead692a042782361347ae815e8d13387"
       }
     },
     {
@@ -1921,9 +1923,9 @@
       },
       "tab": "free",
       "release": {
-        "version": "287",
-        "url": "https://github.com/Rem0o/FanControl.Releases/releases/download/V287/FanControl_287_net_10_0_Installer.exe",
-        "fileName": "FanControl_287_net_10_0_Installer.exe",
+        "version": "288",
+        "url": "https://github.com/Rem0o/FanControl.Releases/releases/download/V288/FanControl_288_net_10_0_Installer.exe",
+        "fileName": "FanControl_288_net_10_0_Installer.exe",
         "installerType": "inno",
         "silentArgs": [
           "/VERYSILENT",
@@ -1931,7 +1933,7 @@
           "/NORESTART",
           "/SP-"
         ],
-        "sha256": "f3abf93aa81d70db7b843daee339747f89c20b4c154bcd3cabbd815b70179469"
+        "sha256": "47c56a82ae57fcfa99c3f6847755e69e00902912071a4996cd98b0731a34174c"
       }
     },
     {
@@ -2961,13 +2963,13 @@
       "tab": "licensed",
       "release": {
         "version": "Creative Cloud",
-        "build": "3389984",
+        "build": "3389608",
         "url": "https://prod-rel-ffc-ccm.oobesaas.adobe.com/adobe-ffc-external/core/v1/wam/download?sapCode=KCCC&wamFeature=nuj-live",
         "fileName": "Creative_Cloud_Set-Up.exe",
         "installerType": "exe",
         "silentArgs": null,
         "sha256": null,
-        "size": 3389984
+        "size": 3389608
       }
     },
     {
@@ -3581,12 +3583,12 @@
       },
       "tab": "free",
       "release": {
-        "version": "126.12.8",
-        "url": "https://desktop.figma.com/win/build/Figma-126.12.8.msi",
-        "fileName": "Figma-126.12.8.msi",
+        "version": "126.13.4",
+        "url": "https://desktop.figma.com/win/build/Figma-126.13.4.msi",
+        "fileName": "Figma-126.13.4.msi",
         "installerType": "wix",
         "silentArgs": null,
-        "sha256": "149c19fefed13d94b3f478c8c6b852c0a6fc1043d7fd8cdd2bbf55fc8b8038bf"
+        "sha256": "16e9dcbbe6e3b0c2779ecf313cc569fcfd3c2acb96f08356b0350ee668c89bbc"
       }
     },
     {
@@ -3916,7 +3918,7 @@
         "version": "6.0.2",
         "build": "2026-08-12|6102432|\"5cebb5b671a423443563bbd50f9b151f\"",
         "url": "https://api.mumuplayer.com/api/dl/win?channel=gw-overseas12",
-        "fileName": "MuMu_6.0.2_14yvQK5C.exe",
+        "fileName": "MuMu_6.0.2_14ETLPTC.exe",
         "installerType": "exe",
         "silentArgs": null,
         "sha256": null,
@@ -4147,13 +4149,13 @@
       },
       "tab": "games",
       "release": {
-        "version": "2026-12-06",
+        "version": "2026-12-07",
         "url": "https://github.com/Vita3K/Vita3K/releases/download/continuous/windows-latest.zip",
         "fileName": "windows-latest.zip",
         "installerType": "zip",
         "silentArgs": null,
         "sha256": null,
-        "size": 38466652
+        "size": 38472206
       }
     },
     {
