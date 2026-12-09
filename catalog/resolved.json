@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-08T11:38:34.081Z",
+  "generatedAt": "2026-12-09T12:20:14.081Z",
   "tabs": [
     {
       "id": "free",
@@ -720,9 +720,9 @@
       },
       "tab": "free",
       "release": {
-        "version": "7.5.1",
-        "url": "https://github.com/telegramdesktop/tdesktop/releases/download/v7.5.1/td-setup-win-x64-7.5.1.exe",
-        "fileName": "td-setup-win-x64-7.5.1.exe",
+        "version": "7.5.2",
+        "url": "https://github.com/telegramdesktop/tdesktop/releases/download/v7.5.2/td-setup-win-x64-7.5.2.exe",
+        "fileName": "td-setup-win-x64-7.5.2.exe",
         "installerType": "inno",
         "silentArgs": [
           "/VERYSILENT",
@@ -730,7 +730,7 @@
           "/NORESTART",
           "/SP-"
         ],
-        "sha256": "11e4df4e5efbaa05808f755be15717d22c8c09551bb270ed31d8a87dd2982336"
+        "sha256": "9e8a7906fcdc01a058595f3dcf1733f428750a7f56f49173d6270640e6c61009"
       }
     },
     {
@@ -877,13 +877,13 @@
       },
       "tab": "free",
       "release": {
-        "version": "1.5.4",
-        "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.4/rustdesk-1.5.4-x86_64.msi",
-        "fileName": "rustdesk-1.5.4-x86_64.msi",
+        "version": "1.5.5",
+        "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-x86_64.msi",
+        "fileName": "rustdesk-1.5.5-x86_64.msi",
         "installerType": "msi",
         "silentArgs": null,
-        "sha256": "ed73b724f3e35adadf5c8ec424a03fee88729b37b7553379719a50f2b99c65fd",
-        "size": 26836992
+        "sha256": "ce62a2b8a9071c295eb7a8661854005caeca502a27d99fee377ebc5e775efa8b",
+        "size": 26865664
       }
     },
     {
@@ -923,12 +923,12 @@
       },
       "tab": "free",
       "release": {
-        "version": "26304.1207.5384.858",
-        "url": "https://teamsinstaller.public.onecdn.static.microsoft/production-windows-x64/26304.1207.5384.858/MSTeams-x64.msix",
+        "version": "26304.1215.5447.8183",
+        "url": "https://teamsinstaller.public.onecdn.static.microsoft/production-windows-x64/26304.1215.5447.8183/MSTeams-x64.msix",
         "fileName": "MSTeams-x64.msix",
         "installerType": "msix",
         "silentArgs": null,
-        "sha256": "25118cfe0a79554cc4b0e22c9c4e4e599c9dc0623a41f4202fab191c3ad7d978"
+        "sha256": "362506e203577279707c2f45df25790229d498d2b487ed3e1fb7aeaf2799819f"
       }
     },
     {
@@ -1140,15 +1140,15 @@
       },
       "tab": "free",
       "release": {
-        "version": "161.0",
-        "url": "https://download-installer.cdn.mozilla.net/pub/thunderbird/releases/161.0/win64/en-US/Thunderbird%20Setup%20161.0.exe",
-        "fileName": "Thunderbird Setup 161.0.exe",
+        "version": "162.0",
+        "url": "https://download-installer.cdn.mozilla.net/pub/thunderbird/releases/162.0/win64/en-US/Thunderbird%20Setup%20162.0.exe",
+        "fileName": "Thunderbird Setup 162.0.exe",
         "installerType": "nullsoft",
         "silentArgs": [
           "/S",
           "/PreventRebootRequired=true"
         ],
-        "sha256": "8575ec2d844f68065ce2b0e7f86d0f8c4027610ddd5193b6a7af796d4bb40306"
+        "sha256": "11fb2870b6709bc25ed8042d05f1eaf66d918cf3cc305bb672d421b7b9e65264"
       }
     },
     {
@@ -1386,8 +1386,8 @@
       },
       "tab": "free",
       "release": {
-        "version": "8.9.0",
-        "url": "https://github.com/leokhoa/laragon/releases/download/8.9.0/laragon-wamp.exe",
+        "version": "8.10.0",
+        "url": "https://github.com/leokhoa/laragon/releases/download/8.10.0/laragon-wamp.exe",
         "fileName": "laragon-wamp.exe",
         "installerType": "inno",
         "silentArgs": [
@@ -1396,7 +1396,7 @@
           "/NORESTART",
           "/SP-"
         ],
-        "sha256": "d1198a75fb4487039242508c54b96af7f0ef054a7cf202442154cd078253e555"
+        "sha256": "8639855d2873004a37ca82a1eb567e344af40c2cdcfe2a63bac37b01597a529e"
       }
     },
     {
@@ -1440,8 +1440,8 @@
       },
       "tab": "free",
       "release": {
-        "version": "2.9.0",
-        "url": "https://edgedl.me.gvt1.com/edgedl/release2/j0qc3/antigravity/stable/2.9.0-4671306730438656/windows-x64/Antigravity%20IDE.exe",
+        "version": "2.10.0",
+        "url": "https://edgedl.me.gvt1.com/edgedl/release2/j0qc3/antigravity/stable/2.10.0-5643617398816768/windows-x64/Antigravity%20IDE.exe",
         "fileName": "Antigravity IDE.exe",
         "installerType": "inno",
         "silentArgs": [
@@ -1450,7 +1450,7 @@
           "/NORESTART",
           "/SP-"
         ],
-        "sha256": "48d8281011643270ee4d19219c7bcbcf8c7bcf37b8f0c637493062a48de1e453"
+        "sha256": "9e15b8febad544327855a006c91245f95355a3187028a7e3d7982489e5a41e3d"
       }
     },
     {
@@ -1535,12 +1535,12 @@
       },
       "tab": "free",
       "release": {
-        "version": "7.7.0.0",
-        "url": "https://github.com/PowerShell/PowerShell/releases/download/v7.7.0/PowerShell-7.7.0.msixbundle",
-        "fileName": "PowerShell-7.7.0.msixbundle",
+        "version": "7.7.1.0",
+        "url": "https://download.microsoft.com/download/a6b99c0d-6a1d-446b-8e1c-ff59228c5965/PowerShell-7.7.1.msixbundle",
+        "fileName": "PowerShell-7.7.1.msixbundle",
         "installerType": "msix",
         "silentArgs": null,
-        "sha256": "e00c349858c2d273f29485541ece91617b435accdd5e3f156d68d5cb97740022"
+        "sha256": "5e53f222e28bd08af2bd8c9f604cbe626f2452c275a53a6925ea069d5cf2c637"
       }
     },
     {
@@ -1607,14 +1607,14 @@
       },
       "tab": "free",
       "release": {
-        "version": "12.40.1",
-        "url": "https://dl.pstmn.io/download/version/12.40.1/windows_64",
+        "version": "12.40.2",
+        "url": "https://dl.pstmn.io/download/version/12.40.2/windows_64",
         "fileName": "windows_64.exe",
         "installerType": "exe",
         "silentArgs": [
           "--silent"
         ],
-        "sha256": "0f506d7f68166990c7e03cbabce45e1dead692a042782361347ae815e8d13387"
+        "sha256": "2c8a148d0aae3f1bb0b782f63f791e1fb542122b1a226aab9945d7a3e2f3f761"
       }
     },
     {
@@ -1748,9 +1748,9 @@
       },
       "tab": "free",
       "release": {
-        "version": "3.33.23",
-        "url": "https://downloads.cursor.com/production/2e11a4762cfadb754c867325465bb36973a214ed/win32/x64/system-setup/CursorSetup-x64-3.33.23.exe",
-        "fileName": "CursorSetup-x64-3.33.23.exe",
+        "version": "3.33.34",
+        "url": "https://downloads.cursor.com/production/da7d658efea8dca5259143d66fbb2bbf4d289fc2/win32/x64/system-setup/CursorSetup-x64-3.33.34.exe",
+        "fileName": "CursorSetup-x64-3.33.34.exe",
         "installerType": "inno",
         "silentArgs": [
           "/VERYSILENT",
@@ -1758,7 +1758,7 @@
           "/NORESTART",
           "/SP-"
         ],
-        "sha256": "54a6c18c28776d4a48d104c2376ef2038ba7d8aa6d2c2f114b7dc792f5de6dad"
+        "sha256": "6beb3976f6e20c29d11af5d8eed514eddf4a3d5acf940993d3d580d570464628"
       }
     },
     {
@@ -2505,9 +2505,9 @@
       },
       "tab": "free",
       "release": {
-        "version": "2.8.5",
-        "url": "https://github.com/clsid2/mpc-hc/releases/download/2.8.5/MPC-HC.2.8.5.x64.exe",
-        "fileName": "MPC-HC.2.8.5.x64.exe",
+        "version": "2.8.6",
+        "url": "https://github.com/clsid2/mpc-hc/releases/download/2.8.6/MPC-HC.2.8.6.x64.exe",
+        "fileName": "MPC-HC.2.8.6.x64.exe",
         "installerType": "inno",
         "silentArgs": [
           "/VERYSILENT",
@@ -2515,7 +2515,7 @@
           "/NORESTART",
           "/SP-"
         ],
-        "sha256": "ef3b3273130f5e4312e608de0253bdc3b96187ef73655603719812973649437e"
+        "sha256": "12163aeec51d62f8a2fa24abea08ff4fa38b4030bcf558241953d944594f25a9"
       }
     },
     {
@@ -2937,13 +2937,13 @@
       "tab": "licensed",
       "release": {
         "version": "Microsoft 365",
-        "build": "7330920",
+        "build": "7330840",
         "url": "https://c2rsetup.officeapps.live.com/c2r/download.aspx?ProductreleaseID=O365HomePremRetail&platform=x64&language=vi-vn&version=O16GA",
         "fileName": "OfficeSetup.exe",
         "installerType": "exe",
         "silentArgs": null,
         "sha256": null,
-        "size": 7330920
+        "size": 7330840
       }
     },
     {
@@ -3342,7 +3342,7 @@
       },
       "tab": "games",
       "release": {
-        "version": "2.11.4",
+        "version": "2.11.5",
         "url": "https://faceit-client.faceit-cdn.net/release/FACEIT-setup-latest.exe",
         "fileName": "FACEIT-setup-latest.exe",
         "installerType": "exe",
@@ -3439,12 +3439,12 @@
       },
       "tab": "free",
       "release": {
-        "version": "5.3.0",
-        "url": "https://download.blender.org/release/Blender5.3/blender-5.3.0-windows-x64.msi",
-        "fileName": "blender-5.3.0-windows-x64.msi",
+        "version": "5.3.1",
+        "url": "https://download.blender.org/release/Blender5.3/blender-5.3.1-windows-x64.msi",
+        "fileName": "blender-5.3.1-windows-x64.msi",
         "installerType": "wix",
         "silentArgs": null,
-        "sha256": "3ff4ec8a488be1148aa2bdb2cb229be21b8050e75931da617934cac254dd726c"
+        "sha256": "7fee8f729b655c758097c70800d0e9c582f7308b6c619647d1cf0bfbe423e8b0"
       }
     },
     {
@@ -3461,15 +3461,15 @@
       },
       "tab": "free",
       "release": {
-        "version": "5.2",
-        "url": "https://github.com/paintdotnet/release/releases/download/v5.2/paint.net.5.2.install.x64.zip",
-        "fileName": "paint.net.5.2.install.x64.zip",
+        "version": "5.2.1",
+        "url": "https://github.com/paintdotnet/release/releases/download/v5.2.1/paint.net.5.2.1.install.x64.zip",
+        "fileName": "paint.net.5.2.1.install.x64.zip",
         "installerType": "exe",
-        "archiveEntry": "paint.net.5.2.install.x64.exe",
+        "archiveEntry": "paint.net.5.2.1.install.x64.exe",
         "silentArgs": [
           "/auto"
         ],
-        "sha256": "fe79df875fab758f06dbe2b0cf1947cc135251f4d8549401bd5b8411ef5773b4"
+        "sha256": "8ea8fd2b72cd658cfe1b1e4702cc462bb90121c48247724e836143c8bdb4dfbd"
       }
     },
     {
@@ -3918,7 +3918,7 @@
         "version": "6.0.2",
         "build": "2026-08-12|6102432|\"5cebb5b671a423443563bbd50f9b151f\"",
         "url": "https://api.mumuplayer.com/api/dl/win?channel=gw-overseas12",
-        "fileName": "MuMu_6.0.2_14ETLPTC.exe",
+        "fileName": "MuMu_6.0.2_14KUMWlC.exe",
         "installerType": "exe",
         "silentArgs": null,
         "sha256": null,
@@ -3966,14 +3966,14 @@
       },
       "tab": "games",
       "release": {
-        "version": "2026-11-11",
-        "build": "2026-11-11|139060480|\"6af4252c-849e500\"",
+        "version": "2026-11-06",
+        "build": "2026-11-06|137915136|\"6aed76d4-8386b00\"",
         "url": "https://www.memuplay.com/download-en.php?file_name=Download-MEmu-Setup&from=official_release",
         "fileName": "MEmu-Setup.exe",
         "installerType": "exe",
         "silentArgs": null,
         "sha256": null,
-        "size": 139060480
+        "size": 137915136
       }
     },
     {
@@ -4149,13 +4149,13 @@
       },
       "tab": "games",
       "release": {
-        "version": "2026-12-07",
+        "version": "2026-12-09",
         "url": "https://github.com/Vita3K/Vita3K/releases/download/continuous/windows-latest.zip",
         "fileName": "windows-latest.zip",
         "installerType": "zip",
         "silentArgs": null,
         "sha256": null,
-        "size": 38472206
+        "size": 38471530
       }
     },
     {
