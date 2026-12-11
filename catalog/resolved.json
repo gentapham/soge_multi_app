@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-10T15:02:22.994Z",
+  "generatedAt": "2026-12-11T16:03:11.194Z",
   "tabs": [
     {
       "id": "free",
@@ -354,15 +354,15 @@
       },
       "tab": "free",
       "release": {
-        "version": "158.1.100.62",
-        "url": "https://github.com/brave/brave-browser/releases/download/v1.100.62/BraveBrowserStandaloneSetup.exe",
+        "version": "159.1.101.63",
+        "url": "https://github.com/brave/brave-browser/releases/download/v1.101.63/BraveBrowserStandaloneSetup.exe",
         "fileName": "BraveBrowserStandaloneSetup.exe",
         "installerType": "exe",
         "silentArgs": [
           "/silent",
           "/install"
         ],
-        "sha256": "66e10718e68471d8589cdafae600aba1304565a32e37454e0706e253b5fd0809"
+        "sha256": "446cfec05313fc6467e028c708677159ee615d7264cbdf87d6210bbaa021979c"
       }
     },
     {
@@ -600,15 +600,15 @@
       },
       "tab": "free",
       "release": {
-        "version": "141.0.6089.56",
-        "url": "https://get.geo.opera.com/pub/opera_gx/141.0.6089.56/win/Opera_GX_141.0.6089.56_Setup_x64.exe",
-        "fileName": "Opera_GX_141.0.6089.56_Setup_x64.exe",
+        "version": "142.0.6098.36",
+        "url": "https://get.geo.opera.com/pub/opera_gx/142.0.6098.36/win/Opera_GX_142.0.6098.36_Setup_x64.exe",
+        "fileName": "Opera_GX_142.0.6098.36_Setup_x64.exe",
         "installerType": "exe",
         "silentArgs": [
           "/silent",
           "/allusers=1"
         ],
-        "sha256": "25e6bf23db7fd14455dc0ac89a42bf72aefd998d7c3e75db2afcfb8b8725b47b"
+        "sha256": "a16531df838ecf3390b5f6d470dafd0a9491d20e8f975a4578217fd07eaf1945"
       }
     },
     {
@@ -647,13 +647,13 @@
       },
       "tab": "free",
       "release": {
-        "version": "6.1.3",
+        "version": "6.1.4",
         "url": "https://github.com/lamquangminh/EVKey/releases/download/Release/EVKey.zip",
         "fileName": "EVKey.zip",
         "installerType": "zip",
         "silentArgs": null,
         "sha256": null,
-        "size": 1214316
+        "size": 1278555
       }
     },
     {
@@ -720,9 +720,9 @@
       },
       "tab": "free",
       "release": {
-        "version": "7.5.2",
-        "url": "https://github.com/telegramdesktop/tdesktop/releases/download/v7.5.2/td-setup-win-x64-7.5.2.exe",
-        "fileName": "td-setup-win-x64-7.5.2.exe",
+        "version": "7.5.3",
+        "url": "https://td.telegram.org/win-x64/td-setup-win-x64-7.5.3.exe",
+        "fileName": "td-setup-win-x64-7.5.3.exe",
         "installerType": "inno",
         "silentArgs": [
           "/VERYSILENT",
@@ -730,7 +730,7 @@
           "/NORESTART",
           "/SP-"
         ],
-        "sha256": "9e8a7906fcdc01a058595f3dcf1733f428750a7f56f49173d6270640e6c61009"
+        "sha256": "3df4528ec476a548120be47b2162107e28ad15401f7d0b758252b640a5973c6c"
       }
     },
     {
@@ -827,14 +827,14 @@
       },
       "tab": "free",
       "release": {
-        "version": "8.37.0",
-        "url": "https://updates.signal.org/desktop/signal-desktop-win-8.37.0.exe",
-        "fileName": "signal-desktop-win-8.37.0.exe",
+        "version": "8.38.0",
+        "url": "https://updates.signal.org/desktop/signal-desktop-win-8.38.0.exe",
+        "fileName": "signal-desktop-win-8.38.0.exe",
         "installerType": "nullsoft",
         "silentArgs": [
           "/S"
         ],
-        "sha256": "e37c0632fc0be780576c334abc3a1a599bab01bbced5a4653e3e8c995da8ac14"
+        "sha256": "a0071727a00ec93eb9a97b8a296d42145ba23359f8403ff664c426c4b7e228db"
       }
     },
     {
@@ -943,14 +943,14 @@
       },
       "tab": "free",
       "release": {
-        "version": "15.84.7",
-        "url": "https://download.teamviewer.com/download/version_15x/TeamViewer_Setup_x64_15.84.7.exe",
-        "fileName": "TeamViewer_Setup_x64_15.84.7.exe",
+        "version": "15.84.8",
+        "url": "https://download.teamviewer.com/download/version_15x/TeamViewer_Setup_x64_15.84.8.exe",
+        "fileName": "TeamViewer_Setup_x64_15.84.8.exe",
         "installerType": "nullsoft",
         "silentArgs": [
           "/S"
         ],
-        "sha256": "d615c22deec06a1f217d4336a7283f44d203c85564e97ed45887a83c01e91b94"
+        "sha256": "f896363c27bb548295089fae19cb374ac1c8b6fe1a343f70d844c1abebcc8af6"
       }
     },
     {
@@ -1605,14 +1605,14 @@
       },
       "tab": "free",
       "release": {
-        "version": "12.40.3",
-        "url": "https://dl.pstmn.io/download/version/12.40.3/windows_64",
+        "version": "12.40.4",
+        "url": "https://dl.pstmn.io/download/version/12.40.4/windows_64",
         "fileName": "windows_64.exe",
         "installerType": "exe",
         "silentArgs": [
           "--silent"
         ],
-        "sha256": "cb7dd2ed4a771d5b32ff8511d46bdafbcbdb2c71043397e99da613e1bdf76c5d"
+        "sha256": "2ff51d1fc0ccef342c58ade9afe13c519878815eec8abaac3b727b419aca05f0"
       }
     },
     {
@@ -2682,14 +2682,14 @@
       },
       "tab": "free",
       "release": {
-        "version": "9.9.0.4252",
-        "url": "https://sf16-web-tos-buz.capcutstatic.com/obj/capcut-web-buz-sg/packages/CapCut_9_9_0_4252_capcutpc_0_creatortool.exe",
-        "fileName": "CapCut_9_9_0_4252_capcutpc_0_creatortool.exe",
+        "version": "10.0.0.4298",
+        "url": "https://sf16-web-tos-buz.capcutstatic.com/obj/capcut-web-buz-sg/packages/CapCut_10_0_0_4298_capcutpc_0_creatortool.exe",
+        "fileName": "CapCut_10_0_0_4298_capcutpc_0_creatortool.exe",
         "installerType": "exe",
         "silentArgs": [
           "/silent_install=1"
         ],
-        "sha256": "e16ecf188403577d9dad57f2ba13bd58652f9647435f5576f0a45d6b7dadbb46"
+        "sha256": "caa8bd7d69dc39b981400c0655509abc1d59f75f0102da0134cbec35ebc0d7b3"
       }
     },
     {
@@ -2880,14 +2880,14 @@
       },
       "tab": "free",
       "release": {
-        "version": "2.4.8",
-        "url": "https://github.com/agalwood/Motrix/releases/download/v2.4.8/Motrix-Setup-2.4.8.exe",
-        "fileName": "Motrix-Setup-2.4.8.exe",
+        "version": "2.5.2",
+        "url": "https://github.com/agalwood/Motrix/releases/download/v2.5.2/Motrix-Setup-2.5.2.exe",
+        "fileName": "Motrix-Setup-2.5.2.exe",
         "installerType": "nullsoft",
         "silentArgs": [
           "/S"
         ],
-        "sha256": "b67db0ba78c17eab14121f1421ca00840dc981ea7770a56137a173ba08a38a4a"
+        "sha256": "3c830043de92d1fb2947332c193296cec664cc016eae992c94c634c7f2390d76"
       }
     },
     {
@@ -3213,16 +3213,16 @@
       },
       "tab": "games",
       "release": {
-        "version": "13.836.0.6349",
-        "url": "https://origin-a.akamaihd.net/EA-Desktop-Client-Download/installer-releases/EAappInstaller-13.836.0.6349-16817646.exe",
-        "fileName": "EAappInstaller-13.836.0.6349-16817646.exe",
+        "version": "13.841.1.6356",
+        "url": "https://origin-a.akamaihd.net/EA-Desktop-Client-Download/installer-releases/EAappInstaller-13.841.1.6356-17061679.exe",
+        "fileName": "EAappInstaller-13.841.1.6356-17061679.exe",
         "installerType": "burn",
         "silentArgs": [
           "/passive",
           "/norestart",
           "/norestart"
         ],
-        "sha256": "a9874bfe31f058559a5a85b3b0dc349d8bc7f21df9b86092938471264cab54fd"
+        "sha256": "869ecce51e50dc9b1469eb5a394784979edda258b1758d8792bd3796e642fd77"
       }
     },
     {
@@ -3916,7 +3916,7 @@
         "version": "6.0.2",
         "build": "2026-08-12|6102432|\"5cebb5b671a423443563bbd50f9b151f\"",
         "url": "https://api.mumuplayer.com/api/dl/win?channel=gw-overseas12",
-        "fileName": "MuMu_6.0.2_14Rq8eoC.exe",
+        "fileName": "MuMu_6.0.2_14XvXZ3C.exe",
         "installerType": "exe",
         "silentArgs": null,
         "sha256": null,
@@ -4143,13 +4143,13 @@
       },
       "tab": "games",
       "release": {
-        "version": "2026-12-10",
+        "version": "2026-12-11",
         "url": "https://github.com/Vita3K/Vita3K/releases/download/continuous/windows-latest.zip",
         "fileName": "windows-latest.zip",
         "installerType": "zip",
         "silentArgs": null,
         "sha256": null,
-        "size": 38471847
+        "size": 38472735
       }
     },
     {
