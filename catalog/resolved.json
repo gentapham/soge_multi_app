@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-11T16:03:11.194Z",
+  "generatedAt": "2026-12-12T15:21:15.031Z",
   "tabs": [
     {
       "id": "free",
@@ -1280,9 +1280,9 @@
       },
       "tab": "free",
       "release": {
-        "version": "1.149.0",
-        "url": "https://vscode.download.prss.microsoft.com/dbazure/download/stable/fd90a6deb021003d28f232fd2199a70348aa3d28/VSCodeSetup-x64-1.149.0.exe",
-        "fileName": "VSCodeSetup-x64-1.149.0.exe",
+        "version": "1.149.1",
+        "url": "https://vscode.download.prss.microsoft.com/dbazure/download/stable/b26542a094470aaf60ce086474e7ff20588b3d0f/VSCodeSetup-x64-1.149.1.exe",
+        "fileName": "VSCodeSetup-x64-1.149.1.exe",
         "installerType": "inno",
         "silentArgs": [
           "/VERYSILENT",
@@ -1290,7 +1290,7 @@
           "/NORESTART",
           "/SP-"
         ],
-        "sha256": "4d1ed48fd5087c26ddea14b70f6d2c207a595f9c5b54116caa426353aedfe7c2"
+        "sha256": "9a88224d66f6e12c4421415dfc7445fefda30ab0792b3dd02300c877a0cf2ea7"
       }
     },
     {
@@ -2024,15 +2024,15 @@
       },
       "tab": "free",
       "release": {
-        "version": "0.102.3101",
-        "url": "https://github.com/microsoft/PowerToys/releases/download/v0.102.3101/PowerToysSetup-0.102.3101.0-x64.exe",
-        "fileName": "PowerToysSetup-0.102.3101.0-x64.exe",
+        "version": "0.102.3290",
+        "url": "https://github.com/microsoft/PowerToys/releases/download/v0.102.3290/PowerToysSetup-0.102.3290.0-x64.exe",
+        "fileName": "PowerToysSetup-0.102.3290.0-x64.exe",
         "installerType": "burn",
         "silentArgs": [
           "/quiet",
           "/norestart"
         ],
-        "sha256": "f1d24a49346167322eb64a2458bd82810519920d1da4c0aeb1788e54c345d142"
+        "sha256": "7ec1e8a10b32f663cb665eee0ecacebefad06e45ec332ad77846e67dd298ac28"
       }
     },
     {
@@ -2311,9 +2311,9 @@
       },
       "tab": "free",
       "release": {
-        "version": "1.19.0",
-        "url": "https://github.com/localsend/localsend/releases/download/v1.19.0/LocalSend-1.19.0-windows-x86-64.exe",
-        "fileName": "LocalSend-1.19.0-windows-x86-64.exe",
+        "version": "1.19.1",
+        "url": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-windows-x86-64.exe",
+        "fileName": "LocalSend-1.19.1-windows-x86-64.exe",
         "installerType": "inno",
         "silentArgs": [
           "/VERYSILENT",
@@ -2321,7 +2321,7 @@
           "/NORESTART",
           "/SP-"
         ],
-        "sha256": "0df76352124634c8d998867b813cb5ae96613f4a3b6e52d8d3e497dba63c01e0"
+        "sha256": "3769facc20090100b40b68836d8dee24fb4a7d5321124af6aad2281f483df98a"
       }
     },
     {
@@ -3603,14 +3603,14 @@
       },
       "tab": "free",
       "release": {
-        "version": "2026.11.0",
-        "url": "https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.0/bit-Bitwarden-Installer-2026.11.0.exe",
-        "fileName": "bit-Bitwarden-Installer-2026.11.0.exe",
+        "version": "2026.11.1",
+        "url": "https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.1/bit-Bitwarden-Installer-2026.11.1.exe",
+        "fileName": "bit-Bitwarden-Installer-2026.11.1.exe",
         "installerType": "nullsoft",
         "silentArgs": [
           "/S"
         ],
-        "sha256": "c8e7ee33b43b9fd6baada11b4355a684bb8944ea58173423fa108d244bcbdf0a"
+        "sha256": "371b83d99a8351b1ff3ab017b464c822947b39f2d49e6518734cd37d2c85953b"
       }
     },
     {
@@ -3916,7 +3916,7 @@
         "version": "6.0.2",
         "build": "2026-08-12|6102432|\"5cebb5b671a423443563bbd50f9b151f\"",
         "url": "https://api.mumuplayer.com/api/dl/win?channel=gw-overseas12",
-        "fileName": "MuMu_6.0.2_14XvXZ3C.exe",
+        "fileName": "MuMu_6.0.2_153bVKhC.exe",
         "installerType": "exe",
         "silentArgs": null,
         "sha256": null,
@@ -4143,13 +4143,13 @@
       },
       "tab": "games",
       "release": {
-        "version": "2026-12-11",
+        "version": "2026-12-12",
         "url": "https://github.com/Vita3K/Vita3K/releases/download/continuous/windows-latest.zip",
         "fileName": "windows-latest.zip",
         "installerType": "zip",
         "silentArgs": null,
         "sha256": null,
-        "size": 38472735
+        "size": 38494568
       }
     },
     {
