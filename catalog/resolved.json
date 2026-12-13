@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-12T15:21:15.031Z",
+  "generatedAt": "2026-12-13T14:07:27.183Z",
   "tabs": [
     {
       "id": "free",
@@ -303,7 +303,7 @@
       },
       "tab": "free",
       "release": {
-        "version": "158.0.8127.108",
+        "version": "157.0.8103.79",
         "url": "https://dl.google.com/dl/chrome/install/googlechromestandaloneenterprise64.msi",
         "fileName": "googlechromestandaloneenterprise64.msi",
         "installerType": "wix",
@@ -1921,9 +1921,9 @@
       },
       "tab": "free",
       "release": {
-        "version": "288",
-        "url": "https://github.com/Rem0o/FanControl.Releases/releases/download/V288/FanControl_288_net_10_0_Installer.exe",
-        "fileName": "FanControl_288_net_10_0_Installer.exe",
+        "version": "289",
+        "url": "https://github.com/Rem0o/FanControl.Releases/releases/download/V289/FanControl_289_net_10_0_Installer.exe",
+        "fileName": "FanControl_289_net_10_0_Installer.exe",
         "installerType": "inno",
         "silentArgs": [
           "/VERYSILENT",
@@ -1931,7 +1931,7 @@
           "/NORESTART",
           "/SP-"
         ],
-        "sha256": "47c56a82ae57fcfa99c3f6847755e69e00902912071a4996cd98b0731a34174c"
+        "sha256": "0ce682631de20d5f8c467d68b3d30bd1a1ecf7800fec8d4832b301f42cd00cc8"
       }
     },
     {
@@ -3916,7 +3916,7 @@
         "version": "6.0.2",
         "build": "2026-08-12|6102432|\"5cebb5b671a423443563bbd50f9b151f\"",
         "url": "https://api.mumuplayer.com/api/dl/win?channel=gw-overseas12",
-        "fileName": "MuMu_6.0.2_153bVKhC.exe",
+        "fileName": "MuMu_6.0.2_158JQO8C.exe",
         "installerType": "exe",
         "silentArgs": null,
         "sha256": null,
@@ -4143,13 +4143,13 @@
       },
       "tab": "games",
       "release": {
-        "version": "2026-12-12",
+        "version": "2026-12-13",
         "url": "https://github.com/Vita3K/Vita3K/releases/download/continuous/windows-latest.zip",
         "fileName": "windows-latest.zip",
         "installerType": "zip",
         "silentArgs": null,
         "sha256": null,
-        "size": 38494568
+        "size": 38513191
       }
     },
     {
