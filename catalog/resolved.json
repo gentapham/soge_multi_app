@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-13T14:07:27.183Z",
+  "generatedAt": "2026-12-14T15:15:27.977Z",
   "tabs": [
     {
       "id": "free",
@@ -647,13 +647,13 @@
       },
       "tab": "free",
       "release": {
-        "version": "6.1.4",
+        "version": "6.1.5",
         "url": "https://github.com/lamquangminh/EVKey/releases/download/Release/EVKey.zip",
         "fileName": "EVKey.zip",
         "installerType": "zip",
         "silentArgs": null,
         "sha256": null,
-        "size": 1278555
+        "size": 1126157
       }
     },
     {
@@ -1605,14 +1605,14 @@
       },
       "tab": "free",
       "release": {
-        "version": "12.40.4",
-        "url": "https://dl.pstmn.io/download/version/12.40.4/windows_64",
+        "version": "12.41.0",
+        "url": "https://dl.pstmn.io/download/version/12.41.0/windows_64",
         "fileName": "windows_64.exe",
         "installerType": "exe",
         "silentArgs": [
           "--silent"
         ],
-        "sha256": "2ff51d1fc0ccef342c58ade9afe13c519878815eec8abaac3b727b419aca05f0"
+        "sha256": "693fd461a576c0ead8c6bc6bf6eeb6b118a20d467ccbd89bbd7efdf3a76e5b9e"
       }
     },
     {
@@ -2758,14 +2758,14 @@
       },
       "tab": "free",
       "release": {
-        "version": "11.0.9.585",
-        "build": "2026-10-30|184718176|\"629d8bf949179cb8e989d0316dedde8d:1793691415.645277\"",
-        "url": "https://us.download.nvidia.com/nvapp/client/11.0.9.585/x64/NVIDIA_app_v11.0.9.585_x64.exe",
-        "fileName": "NVIDIA_app_v11.0.9.585_x64.exe",
+        "version": "11.0.9.603",
+        "build": "2026-12-07|184787896|\"c61dc0d8cadeead0329819bba4804cf9:1797231516.746742\"",
+        "url": "https://us.download.nvidia.com/nvapp/client/11.0.9.603/x64/NVIDIA_app_v11.0.9.603_x64.exe",
+        "fileName": "NVIDIA_app_v11.0.9.603_x64.exe",
         "installerType": "exe",
         "silentArgs": null,
         "sha256": null,
-        "size": 184718176
+        "size": 184787896
       }
     },
     {
@@ -3916,7 +3916,7 @@
         "version": "6.0.2",
         "build": "2026-08-12|6102432|\"5cebb5b671a423443563bbd50f9b151f\"",
         "url": "https://api.mumuplayer.com/api/dl/win?channel=gw-overseas12",
-        "fileName": "MuMu_6.0.2_158JQO8C.exe",
+        "fileName": "MuMu_6.0.2_15eRwUqC.exe",
         "installerType": "exe",
         "silentArgs": null,
         "sha256": null,
@@ -3964,14 +3964,14 @@
       },
       "tab": "games",
       "release": {
-        "version": "2026-11-11",
-        "build": "2026-11-11|139060480|\"6af4252c-849e500\"",
+        "version": "2026-11-06",
+        "build": "2026-11-06|137915136|\"6aed76d4-8386b00\"",
         "url": "https://www.memuplay.com/download-en.php?file_name=Download-MEmu-Setup&from=official_release",
         "fileName": "MEmu-Setup.exe",
         "installerType": "exe",
         "silentArgs": null,
         "sha256": null,
-        "size": 139060480
+        "size": 137915136
       }
     },
     {
@@ -3988,7 +3988,7 @@
       },
       "tab": "games",
       "release": {
-        "version": "159.0.8140.0",
+        "version": "26.11.1167.1",
         "url": "https://dl.google.com/tag/s/appguid={47B07D71-505D-4665-AFD4-4972A30C6530}&appname=GPG&needsadmin=true&ap=beta/play/games/Install-GooglePlayGames.exe",
         "fileName": "Install-GooglePlayGames.exe",
         "installerType": "exe",
@@ -4143,13 +4143,13 @@
       },
       "tab": "games",
       "release": {
-        "version": "2026-12-13",
+        "version": "2026-12-14",
         "url": "https://github.com/Vita3K/Vita3K/releases/download/continuous/windows-latest.zip",
         "fileName": "windows-latest.zip",
         "installerType": "zip",
         "silentArgs": null,
         "sha256": null,
-        "size": 38513191
+        "size": 38532399
       }
     },
     {
@@ -4187,14 +4187,14 @@
       },
       "tab": "games",
       "release": {
-        "version": "2127.1",
-        "url": "https://github.com/azahar-emu/azahar/releases/download/2127.1/azahar-windows-msvc-2127.1-installer.exe",
-        "fileName": "azahar-windows-msvc-2127.1-installer.exe",
+        "version": "2127.1.1",
+        "url": "https://github.com/azahar-emu/azahar/releases/download/2127.1.1/azahar-windows-msvc-2127.1.1-installer.exe",
+        "fileName": "azahar-windows-msvc-2127.1.1-installer.exe",
         "installerType": "nullsoft",
         "silentArgs": [
           "/S"
         ],
-        "sha256": "fe710b0378e2ae9e5a752348dd1467838572e09403dc454a45a88a079f32bb90"
+        "sha256": "f4532120cddd4197b243e3c69d82eac50f93ce200344f3b4803b0351e425d6a5"
       }
     },
     {
