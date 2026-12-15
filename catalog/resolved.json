@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-14T15:15:27.977Z",
+  "generatedAt": "2026-12-15T20:00:14.166Z",
   "tabs": [
     {
       "id": "free",
@@ -303,7 +303,7 @@
       },
       "tab": "free",
       "release": {
-        "version": "157.0.8103.79",
+        "version": "159.0.8154.59",
         "url": "https://dl.google.com/dl/chrome/install/googlechromestandaloneenterprise64.msi",
         "fileName": "googlechromestandaloneenterprise64.msi",
         "installerType": "wix",
@@ -748,12 +748,12 @@
       },
       "tab": "free",
       "release": {
-        "version": "1.0.9273",
-        "url": "https://stable.dl2.discordapp.net/distro/app/stable/win/x64/1.0.9273/DiscordSetup.exe",
+        "version": "1.0.9274",
+        "url": "https://stable.dl2.discordapp.net/distro/app/stable/win/x64/1.0.9274/DiscordSetup.exe",
         "fileName": "DiscordSetup.exe",
         "installerType": "exe",
         "silentArgs": null,
-        "sha256": "c3cc0f95105efd8698425d7d92ced95d7ae0a1d9a55ce443d36fb9d776e1afe0"
+        "sha256": "8cd197b8fdc0620dbf7aa15484bdd68f63536bce7ce6e290e301742de47bcb1e"
       }
     },
     {
@@ -851,14 +851,14 @@
       },
       "tab": "free",
       "release": {
-        "version": "1.12.36",
-        "url": "https://packages.element.io/desktop/install/win32/x64/Element%20Setup%201.12.36.exe",
-        "fileName": "Element Setup 1.12.36.exe",
+        "version": "1.12.37",
+        "url": "https://packages.element.io/desktop/install/win32/x64/Element%20Setup%201.12.37.exe",
+        "fileName": "Element Setup 1.12.37.exe",
         "installerType": "exe",
         "silentArgs": [
           "--silent"
         ],
-        "sha256": "1ec8cfa2c027b1ab64f0d8408fae995e9028bd123d0cc8806c9817dbc0084918"
+        "sha256": "024d87241df07fe2d766154b0a618a96f8269d4d8737ad6335ac291b4ae2190e"
       }
     },
     {
@@ -1605,14 +1605,14 @@
       },
       "tab": "free",
       "release": {
-        "version": "12.41.0",
-        "url": "https://dl.pstmn.io/download/version/12.41.0/windows_64",
+        "version": "12.41.1",
+        "url": "https://dl.pstmn.io/download/version/12.41.1/windows_64",
         "fileName": "windows_64.exe",
         "installerType": "exe",
         "silentArgs": [
           "--silent"
         ],
-        "sha256": "693fd461a576c0ead8c6bc6bf6eeb6b118a20d467ccbd89bbd7efdf3a76e5b9e"
+        "sha256": "2393243f04bbb31d1e9572aabd73b0f7d823967846364e8e1b4c5ad93d28bc7b"
       }
     },
     {
@@ -1746,9 +1746,9 @@
       },
       "tab": "free",
       "release": {
-        "version": "3.33.34",
-        "url": "https://downloads.cursor.com/production/da7d658efea8dca5259143d66fbb2bbf4d289fc2/win32/x64/system-setup/CursorSetup-x64-3.33.34.exe",
-        "fileName": "CursorSetup-x64-3.33.34.exe",
+        "version": "3.34.8",
+        "url": "https://downloads.cursor.com/production/c46d33c724e6701d300a14fedf90b9b3af416377/win32/x64/system-setup/CursorSetup-x64-3.34.8.exe",
+        "fileName": "CursorSetup-x64-3.34.8.exe",
         "installerType": "inno",
         "silentArgs": [
           "/VERYSILENT",
@@ -1756,7 +1756,7 @@
           "/NORESTART",
           "/SP-"
         ],
-        "sha256": "6beb3976f6e20c29d11af5d8eed514eddf4a3d5acf940993d3d580d570464628"
+        "sha256": "463facedcf78782f7d16f406842ca0d51136ca10ed6adf7cf65feb53624991a8"
       }
     },
     {
@@ -1773,14 +1773,14 @@
       },
       "tab": "free",
       "release": {
-        "version": "3.10.0.0",
-        "url": "https://download.jetbrains.com/toolbox/jetbrains-toolbox-3.10.0.90010.exe",
-        "fileName": "jetbrains-toolbox-3.10.0.90010.exe",
+        "version": "3.10.1.0",
+        "url": "https://download.jetbrains.com/toolbox/jetbrains-toolbox-3.10.1.90348.exe",
+        "fileName": "jetbrains-toolbox-3.10.1.90348.exe",
         "installerType": "exe",
         "silentArgs": [
           "/headless"
         ],
-        "sha256": "493859992247f91d1bc6ac54a51ed1f971d1c60d5ec93601146e41e7fbd011cd"
+        "sha256": "2170c2a4568ade483521db4cb89f5f2b0d0c53e01e3317a407b17e4935aa2c94"
       }
     },
     {
@@ -2732,14 +2732,14 @@
       },
       "tab": "free",
       "release": {
-        "version": "2.26.3",
-        "url": "https://www.foobar2000.org/files/foobar2000-x64_v2.26.3.exe",
-        "fileName": "foobar2000-x64_v2.26.3.exe",
+        "version": "2.26.4",
+        "url": "https://www.foobar2000.org/files/foobar2000-x64_v2.26.4.exe",
+        "fileName": "foobar2000-x64_v2.26.4.exe",
         "installerType": "nullsoft",
         "silentArgs": [
           "/S"
         ],
-        "sha256": "b8a92891013d3af81ee7b51393e85e963dc099e7e4958f8cf392bfa252425183"
+        "sha256": "e6f18b9e6545c9737f1437856d2d5cd9d5dad09ab00eb281ff519ead83b83aa6"
       }
     },
     {
@@ -2935,13 +2935,13 @@
       "tab": "licensed",
       "release": {
         "version": "Microsoft 365",
-        "build": "7330840",
+        "build": "7330912",
         "url": "https://c2rsetup.officeapps.live.com/c2r/download.aspx?ProductreleaseID=O365HomePremRetail&platform=x64&language=vi-vn&version=O16GA",
         "fileName": "OfficeSetup.exe",
         "installerType": "exe",
         "silentArgs": null,
         "sha256": null,
-        "size": 7330840
+        "size": 7330912
       }
     },
     {
@@ -3916,7 +3916,7 @@
         "version": "6.0.2",
         "build": "2026-08-12|6102432|\"5cebb5b671a423443563bbd50f9b151f\"",
         "url": "https://api.mumuplayer.com/api/dl/win?channel=gw-overseas12",
-        "fileName": "MuMu_6.0.2_15eRwUqC.exe",
+        "fileName": "MuMu_6.0.2_15lRIVkC.exe",
         "installerType": "exe",
         "silentArgs": null,
         "sha256": null,
@@ -3964,14 +3964,14 @@
       },
       "tab": "games",
       "release": {
-        "version": "2026-11-06",
-        "build": "2026-11-06|137915136|\"6aed76d4-8386b00\"",
+        "version": "2026-11-11",
+        "build": "2026-11-11|139060480|\"6af4252c-849e500\"",
         "url": "https://www.memuplay.com/download-en.php?file_name=Download-MEmu-Setup&from=official_release",
         "fileName": "MEmu-Setup.exe",
         "installerType": "exe",
         "silentArgs": null,
         "sha256": null,
-        "size": 137915136
+        "size": 139060480
       }
     },
     {
@@ -4143,13 +4143,13 @@
       },
       "tab": "games",
       "release": {
-        "version": "2026-12-14",
+        "version": "2026-12-15",
         "url": "https://github.com/Vita3K/Vita3K/releases/download/continuous/windows-latest.zip",
         "fileName": "windows-latest.zip",
         "installerType": "zip",
         "silentArgs": null,
         "sha256": null,
-        "size": 38532399
+        "size": 38536750
       }
     },
     {
