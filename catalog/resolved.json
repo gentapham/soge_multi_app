@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-15T20:00:14.166Z",
+  "generatedAt": "2026-12-16T12:04:14.121Z",
   "tabs": [
     {
       "id": "free",
@@ -430,14 +430,14 @@
       },
       "tab": "free",
       "release": {
-        "version": "162.0-1",
-        "url": "https://dl.librewolf.net/librewolf/162.0-1/librewolf-162.0-1-windows-x86_64-setup.exe",
-        "fileName": "librewolf-162.0-1-windows-x86_64-setup.exe",
+        "version": "162.0.1-1",
+        "url": "https://dl.librewolf.net/librewolf/162.0.1-1/librewolf-162.0.1-1-windows-x86_64-setup.exe",
+        "fileName": "librewolf-162.0.1-1-windows-x86_64-setup.exe",
         "installerType": "nullsoft",
         "silentArgs": [
           "/S"
         ],
-        "sha256": "575c1c1fef1b6494fe093f7754f1e64d4cedd4bd6d62eee455620132a74b03a8"
+        "sha256": "dac7d0b6aab3e92c1dd3e7b4136aebce72798d3d7e4464b74107c19d737c91df"
       }
     },
     {
@@ -505,16 +505,16 @@
       },
       "tab": "free",
       "release": {
-        "version": "157.0.8103.78",
-        "url": "https://github.com/ungoogled-software/ungoogled-chromium-windows/releases/download/157.0.8103.78-1.1/ungoogled-chromium_157.0.8103.78-1.1_installer_x64.exe",
-        "fileName": "ungoogled-chromium_157.0.8103.78-1.1_installer_x64.exe",
+        "version": "158.0.8127.36",
+        "url": "https://github.com/ungoogled-software/ungoogled-chromium-windows/releases/download/158.0.8127.36-1.1/ungoogled-chromium_158.0.8127.36-1.1_installer_x64.exe",
+        "fileName": "ungoogled-chromium_158.0.8127.36-1.1_installer_x64.exe",
         "installerType": "exe",
         "silentArgs": [
           "/silent",
           "/install",
           "--system-level"
         ],
-        "sha256": "835a6f337dc8ef199d2297110a2d7568df77b7bf1bc1282083770c1ea5ccb610"
+        "sha256": "2485b37c68564c3c535358864d0526fc469f86309a58ff1a0a10dc1bec65932c"
       }
     },
     {
@@ -1555,8 +1555,8 @@
       },
       "tab": "free",
       "release": {
-        "version": "4.102.0",
-        "url": "https://desktop.docker.com/win/main/amd64/247973/Docker%20Desktop%20Installer.exe",
+        "version": "4.103.0",
+        "url": "https://desktop.docker.com/win/main/amd64/249122/Docker%20Desktop%20Installer.exe",
         "fileName": "Docker Desktop Installer.exe",
         "installerType": "exe",
         "silentArgs": [
@@ -1605,14 +1605,14 @@
       },
       "tab": "free",
       "release": {
-        "version": "12.41.1",
-        "url": "https://dl.pstmn.io/download/version/12.41.1/windows_64",
+        "version": "12.41.2",
+        "url": "https://dl.pstmn.io/download/version/12.41.2/windows_64",
         "fileName": "windows_64.exe",
         "installerType": "exe",
         "silentArgs": [
           "--silent"
         ],
-        "sha256": "2393243f04bbb31d1e9572aabd73b0f7d823967846364e8e1b4c5ad93d28bc7b"
+        "sha256": "c925b7e0981cd005ddeb76db8f5f0e55cb6daccf20e26b046cff839b3638da63"
       }
     },
     {
@@ -1948,9 +1948,9 @@
       },
       "tab": "free",
       "release": {
-        "version": "3.02",
-        "url": "https://download.cpuid.com/cpu-z/cpu-z_3.02-en.exe",
-        "fileName": "cpu-z_3.02-en.exe",
+        "version": "3.02.1",
+        "url": "https://download.cpuid.com/cpu-z/cpu-z_3.02.1-en.exe",
+        "fileName": "cpu-z_3.02.1-en.exe",
         "installerType": "inno",
         "silentArgs": [
           "/VERYSILENT",
@@ -1958,7 +1958,7 @@
           "/NORESTART",
           "/SP-"
         ],
-        "sha256": "7109edaeffddd39b75d170d5465263185cc80103f37f49065709e91ddcecee8d"
+        "sha256": "ee46f1ab5a4165bb64a9a51c51cfae579ac1c2f869f976efee245aef11e11a9e"
       }
     },
     {
@@ -2123,9 +2123,9 @@
       },
       "tab": "free",
       "release": {
-        "version": "4.34",
-        "url": "https://diskanalyzer.com/files/wiztree_4_34_setup.exe",
-        "fileName": "wiztree_4_34_setup.exe",
+        "version": "4.35",
+        "url": "https://diskanalyzer.com/files/wiztree_4_35_setup.exe",
+        "fileName": "wiztree_4_35_setup.exe",
         "installerType": "inno",
         "silentArgs": [
           "/VERYSILENT",
@@ -2133,7 +2133,7 @@
           "/NORESTART",
           "/SP-"
         ],
-        "sha256": "77e75b83b59673a49dc88ba60471776df3646baee30a82453db01ff6ad83ef2c"
+        "sha256": "8c7a9432f2d92dc51c2aa2d46bdf96525cce88241e63964e1f7f23cba3ab4c22"
       }
     },
     {
@@ -2657,14 +2657,14 @@
       },
       "tab": "free",
       "release": {
-        "version": "26.08.3",
-        "url": "https://download.kde.org/stable/kdenlive/26.08/windows/kdenlive-26.08.3.exe",
-        "fileName": "kdenlive-26.08.3.exe",
+        "version": "26.12.0",
+        "url": "https://download.kde.org/stable/kdenlive/26.12/windows/kdenlive-26.12.0.exe",
+        "fileName": "kdenlive-26.12.0.exe",
         "installerType": "nullsoft",
         "silentArgs": [
           "/S"
         ],
-        "sha256": "1f4027f287c3066887b1c112664b10c4e71a6772914fd5ea41074df429652186"
+        "sha256": "c6f868226a51d99acfae77a6f87e258be07929099b2b6d004d7b289515e5fb8f"
       }
     },
     {
@@ -3010,9 +3010,9 @@
       },
       "tab": "licensed",
       "release": {
-        "version": "7.23.0",
-        "url": "https://www.rarlab.com/rar/winrar-x64-723vn.exe",
-        "fileName": "winrar-x64-723vn.exe",
+        "version": "7.30.0",
+        "url": "https://www.rarlab.com/rar/winrar-x64-730vn.exe",
+        "fileName": "winrar-x64-730vn.exe",
         "installerType": "exe",
         "silentArgs": [
           "-s1"
@@ -3916,7 +3916,7 @@
         "version": "6.0.2",
         "build": "2026-08-12|6102432|\"5cebb5b671a423443563bbd50f9b151f\"",
         "url": "https://api.mumuplayer.com/api/dl/win?channel=gw-overseas12",
-        "fileName": "MuMu_6.0.2_15lRIVkC.exe",
+        "fileName": "MuMu_6.0.2_15pMr3yC.exe",
         "installerType": "exe",
         "silentArgs": null,
         "sha256": null,
@@ -3988,7 +3988,7 @@
       },
       "tab": "games",
       "release": {
-        "version": "26.11.1167.1",
+        "version": "160.0.8193.0",
         "url": "https://dl.google.com/tag/s/appguid={47B07D71-505D-4665-AFD4-4972A30C6530}&appname=GPG&needsadmin=true&ap=beta/play/games/Install-GooglePlayGames.exe",
         "fileName": "Install-GooglePlayGames.exe",
         "installerType": "exe",
@@ -4143,13 +4143,13 @@
       },
       "tab": "games",
       "release": {
-        "version": "2026-12-15",
+        "version": "2026-12-16",
         "url": "https://github.com/Vita3K/Vita3K/releases/download/continuous/windows-latest.zip",
         "fileName": "windows-latest.zip",
         "installerType": "zip",
         "silentArgs": null,
         "sha256": null,
-        "size": 38536750
+        "size": 38548576
       }
     },
     {
@@ -4413,14 +4413,14 @@
       },
       "tab": "windows",
       "release": {
-        "version": "2025-03-03",
-        "build": "2025-03-03|19463448|\"0xF9DFCC6713CCD0CD3366C378E5A1B6F4D79F0771CCC79BF83C2CDEADF7DA3810\"",
+        "version": "latest",
+        "build": "90",
         "url": "https://go.microsoft.com/fwlink/?LinkId=691209",
         "fileName": "MediaCreationTool_Win10.exe",
         "installerType": "exe",
         "silentArgs": null,
         "sha256": null,
-        "size": 19463448
+        "size": 90
       }
     },
     {
