@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-17T06:51:56.006Z",
+  "generatedAt": "2026-12-18T06:13:13.577Z",
   "tabs": [
     {
       "id": "free",
@@ -303,7 +303,7 @@
       },
       "tab": "free",
       "release": {
-        "version": "159.0.8154.108",
+        "version": "159.0.8154.113",
         "url": "https://dl.google.com/dl/chrome/install/googlechromestandaloneenterprise64.msi",
         "fileName": "googlechromestandaloneenterprise64.msi",
         "installerType": "wix",
@@ -354,15 +354,15 @@
       },
       "tab": "free",
       "release": {
-        "version": "159.1.101.63",
-        "url": "https://github.com/brave/brave-browser/releases/download/v1.101.63/BraveBrowserStandaloneSetup.exe",
+        "version": "159.1.101.66",
+        "url": "https://github.com/brave/brave-browser/releases/download/v1.101.66/BraveBrowserStandaloneSetup.exe",
         "fileName": "BraveBrowserStandaloneSetup.exe",
         "installerType": "exe",
         "silentArgs": [
           "/silent",
           "/install"
         ],
-        "sha256": "446cfec05313fc6467e028c708677159ee615d7264cbdf87d6210bbaa021979c"
+        "sha256": "6c5ce08fb17f78d7470f7da6e767f49fb49d23d94b6d1f8aa8592d30cbb4bb65"
       }
     },
     {
@@ -480,15 +480,15 @@
       },
       "tab": "free",
       "release": {
-        "version": "12.21.0@159.0",
-        "url": "https://github.com/Floorp-Projects/Floorp/releases/download/v12.21.0/floorp-windows-x86_64.installer.exe",
+        "version": "12.21.6@162.0.1",
+        "url": "https://github.com/Floorp-Projects/Floorp/releases/download/v12.21.6/floorp-windows-x86_64.installer.exe",
         "fileName": "floorp-windows-x86_64.installer.exe",
         "installerType": "nullsoft",
         "silentArgs": [
           "/S",
           "/PreventRebootRequired=true"
         ],
-        "sha256": "e5591a25e104189fe882814f2b4c0c8f745c5b38af5c4e206deca563e950148d"
+        "sha256": "e66d3235ddca40e553886a1ed520d2bc90c8bdf2f157cdce181ff8c9e58cb792"
       }
     },
     {
@@ -552,8 +552,8 @@
       },
       "tab": "free",
       "release": {
-        "version": "156.0.4314.58",
-        "url": "https://download.microsoft.com/download/6a05dff7-d4e0-4e1f-a773-efe3f9c17341/MicrosoftEdgeEnterpriseX64.msi",
+        "version": "159.0.4402.70",
+        "url": "https://download.microsoft.com/download/95817642-04c6-4382-ac01-c00310522ce2/MicrosoftEdgeEnterpriseX64.msi",
         "fileName": "MicrosoftEdgeEnterpriseX64.msi",
         "installerType": "msi",
         "silentArgs": null,
@@ -600,15 +600,15 @@
       },
       "tab": "free",
       "release": {
-        "version": "142.0.6098.36",
-        "url": "https://get.geo.opera.com/pub/opera_gx/142.0.6098.36/win/Opera_GX_142.0.6098.36_Setup_x64.exe",
-        "fileName": "Opera_GX_142.0.6098.36_Setup_x64.exe",
+        "version": "142.0.6098.52",
+        "url": "https://get.geo.opera.com/pub/opera_gx/142.0.6098.52/win/Opera_GX_142.0.6098.52_Setup_x64.exe",
+        "fileName": "Opera_GX_142.0.6098.52_Setup_x64.exe",
         "installerType": "exe",
         "silentArgs": [
           "/silent",
           "/allusers=1"
         ],
-        "sha256": "a16531df838ecf3390b5f6d470dafd0a9491d20e8f975a4578217fd07eaf1945"
+        "sha256": "91a2ba8336f454608b61a2d1f7872994b3410d287122313865bde09bd29b4a10"
       }
     },
     {
@@ -647,13 +647,13 @@
       },
       "tab": "free",
       "release": {
-        "version": "6.1.5",
+        "version": "6.2.0",
         "url": "https://github.com/lamquangminh/EVKey/releases/download/Release/EVKey.zip",
         "fileName": "EVKey.zip",
         "installerType": "zip",
         "silentArgs": null,
         "sha256": null,
-        "size": 1126157
+        "size": 1090842
       }
     },
     {
@@ -721,7 +721,7 @@
       "tab": "free",
       "release": {
         "version": "7.5.3",
-        "url": "https://td.telegram.org/win-x64/td-setup-win-x64-7.5.3.exe",
+        "url": "https://github.com/telegramdesktop/tdesktop/releases/download/v7.5.3/td-setup-win-x64-7.5.3.exe",
         "fileName": "td-setup-win-x64-7.5.3.exe",
         "installerType": "inno",
         "silentArgs": [
@@ -798,7 +798,7 @@
       },
       "tab": "free",
       "release": {
-        "version": "9.8.5",
+        "version": "9.8.6",
         "url": "https://download.anydesk.com/AnyDesk.exe",
         "fileName": "AnyDesk.exe",
         "installerType": "exe",
@@ -827,14 +827,14 @@
       },
       "tab": "free",
       "release": {
-        "version": "8.38.0",
-        "url": "https://updates.signal.org/desktop/signal-desktop-win-8.38.0.exe",
-        "fileName": "signal-desktop-win-8.38.0.exe",
+        "version": "8.39.1",
+        "url": "https://updates.signal.org/desktop/signal-desktop-win-8.39.1.exe",
+        "fileName": "signal-desktop-win-8.39.1.exe",
         "installerType": "nullsoft",
         "silentArgs": [
           "/S"
         ],
-        "sha256": "a0071727a00ec93eb9a97b8a296d42145ba23359f8403ff664c426c4b7e228db"
+        "sha256": "24d9329fee1cb484d132384846a7984d2ef1d33f410e788130740ed1e80f7a3d"
       }
     },
     {
@@ -851,14 +851,14 @@
       },
       "tab": "free",
       "release": {
-        "version": "1.12.37",
-        "url": "https://packages.element.io/desktop/install/win32/x64/Element%20Setup%201.12.37.exe",
-        "fileName": "Element Setup 1.12.37.exe",
+        "version": "1.12.38",
+        "url": "https://packages.element.io/desktop/install/win32/x64/Element%20Setup%201.12.38.exe",
+        "fileName": "Element Setup 1.12.38.exe",
         "installerType": "exe",
         "silentArgs": [
           "--silent"
         ],
-        "sha256": "024d87241df07fe2d766154b0a618a96f8269d4d8737ad6335ac291b4ae2190e"
+        "sha256": "3d27cc39e88bec98048367401b92d344e33450d8dc19fd99af63c8ecce913725"
       }
     },
     {
@@ -921,12 +921,12 @@
       },
       "tab": "free",
       "release": {
-        "version": "26304.1215.5447.8183",
-        "url": "https://teamsinstaller.public.onecdn.static.microsoft/production-windows-x64/26304.1215.5447.8183/MSTeams-x64.msix",
+        "version": "26334.1703.5459.7547",
+        "url": "https://teamsinstaller.public.onecdn.static.microsoft/production-windows-x64/26334.1703.5459.7547/MSTeams-x64.msix",
         "fileName": "MSTeams-x64.msix",
         "installerType": "msix",
         "silentArgs": null,
-        "sha256": "362506e203577279707c2f45df25790229d498d2b487ed3e1fb7aeaf2799819f"
+        "sha256": "ac92373d140d218d6ef4a6f4f0e55d6cb1c08eca83ab2f2fa93fcaef428734e0"
       }
     },
     {
@@ -943,14 +943,14 @@
       },
       "tab": "free",
       "release": {
-        "version": "15.84.8",
-        "url": "https://download.teamviewer.com/download/version_15x/TeamViewer_Setup_x64_15.84.8.exe",
-        "fileName": "TeamViewer_Setup_x64_15.84.8.exe",
+        "version": "15.85.3",
+        "url": "https://download.teamviewer.com/download/version_15x/TeamViewer_Setup_x64_15.85.3.exe",
+        "fileName": "TeamViewer_Setup_x64_15.85.3.exe",
         "installerType": "nullsoft",
         "silentArgs": [
           "/S"
         ],
-        "sha256": "f896363c27bb548295089fae19cb374ac1c8b6fe1a343f70d844c1abebcc8af6"
+        "sha256": "d531e66c2c9991645dbbb8af0e9b91d8f024f0e90e478c7d5f1a4335ab19d476"
       }
     },
     {
@@ -1336,12 +1336,12 @@
       },
       "tab": "free",
       "release": {
-        "version": "26.15.0",
-        "url": "https://nodejs.org/dist/v26.15.0/node-v26.15.0-x64.msi",
-        "fileName": "node-v26.15.0-x64.msi",
+        "version": "26.15.1",
+        "url": "https://nodejs.org/dist/v26.15.1/node-v26.15.1-x64.msi",
+        "fileName": "node-v26.15.1-x64.msi",
         "installerType": "wix",
         "silentArgs": null,
-        "sha256": "602cbdabc96eee5791ce5240c335d93932787ce746d35a48016ac16ddd734ca4"
+        "sha256": "23756b66f3818ec4a8eeb205eb7088c9559b126444cb1f63351bbe9dce78ff82"
       }
     },
     {
@@ -1746,9 +1746,9 @@
       },
       "tab": "free",
       "release": {
-        "version": "3.34.23",
-        "url": "https://downloads.cursor.com/production/33714e40ca193af7d35bce37ea8f21bc8f26ec32/win32/x64/system-setup/CursorSetup-x64-3.34.23.exe",
-        "fileName": "CursorSetup-x64-3.34.23.exe",
+        "version": "3.35.4",
+        "url": "https://downloads.cursor.com/production/212f328bc5d0111a7380463c78912885b648b440/win32/x64/system-setup/CursorSetup-x64-3.35.4.exe",
+        "fileName": "CursorSetup-x64-3.35.4.exe",
         "installerType": "inno",
         "silentArgs": [
           "/VERYSILENT",
@@ -1756,7 +1756,7 @@
           "/NORESTART",
           "/SP-"
         ],
-        "sha256": "07ca6754f1f2dad2e21774f9ceb3806b517cbb1ed4cc606437441cd7b186a986"
+        "sha256": "f85d41b328882f5ee5142df488e0ac8c5788e0653358cfdf63b3db721b961a7a"
       }
     },
     {
@@ -2503,9 +2503,9 @@
       },
       "tab": "free",
       "release": {
-        "version": "2.8.6",
-        "url": "https://github.com/clsid2/mpc-hc/releases/download/2.8.6/MPC-HC.2.8.6.x64.exe",
-        "fileName": "MPC-HC.2.8.6.x64.exe",
+        "version": "2.8.7",
+        "url": "https://github.com/clsid2/mpc-hc/releases/download/2.8.7/MPC-HC.2.8.7.x64.exe",
+        "fileName": "MPC-HC.2.8.7.x64.exe",
         "installerType": "inno",
         "silentArgs": [
           "/VERYSILENT",
@@ -2513,7 +2513,7 @@
           "/NORESTART",
           "/SP-"
         ],
-        "sha256": "12163aeec51d62f8a2fa24abea08ff4fa38b4030bcf558241953d944594f25a9"
+        "sha256": "fd08fc63aa583472b1cd36ff9a29029570b27a246d4b06dc0dd402d622de72ef"
       }
     },
     {
@@ -2707,7 +2707,7 @@
       },
       "tab": "free",
       "release": {
-        "version": "1.3.13.2972.g6a2b09afd11e",
+        "version": "1.3.14.3042.gfdd7fef95d9f",
         "url": "https://download.scdn.co/SpotifyFullSetupX64.exe",
         "fileName": "SpotifyFullSetupX64.exe",
         "installerType": "exe",
@@ -3581,12 +3581,12 @@
       },
       "tab": "free",
       "release": {
-        "version": "126.13.5",
-        "url": "https://desktop.figma.com/win/build/Figma-126.13.5.msi",
-        "fileName": "Figma-126.13.5.msi",
+        "version": "126.13.7",
+        "url": "https://desktop.figma.com/win/build/Figma-126.13.7.msi",
+        "fileName": "Figma-126.13.7.msi",
         "installerType": "wix",
         "silentArgs": null,
-        "sha256": "9a31390b7873f59ae35e9997aab2956b62226615f00edf972ff761e423d46b05"
+        "sha256": "807600dfe2a313dd6c3ea3a9ccaf7a70f25a38a40a4a9825bedec0c6aeab0813"
       }
     },
     {
@@ -3603,14 +3603,14 @@
       },
       "tab": "free",
       "release": {
-        "version": "2026.11.1",
-        "url": "https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.1/bit-Bitwarden-Installer-2026.11.1.exe",
-        "fileName": "bit-Bitwarden-Installer-2026.11.1.exe",
+        "version": "2026.11.2",
+        "url": "https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.2/bit-Bitwarden-Installer-2026.11.2.exe",
+        "fileName": "bit-Bitwarden-Installer-2026.11.2.exe",
         "installerType": "nullsoft",
         "silentArgs": [
           "/S"
         ],
-        "sha256": "371b83d99a8351b1ff3ab017b464c822947b39f2d49e6518734cd37d2c85953b"
+        "sha256": "65157dea2e151991def58700d8ccd0728d10873c84867c9d4a54319403cb81ca"
       }
     },
     {
@@ -3916,7 +3916,7 @@
         "version": "6.0.2",
         "build": "2026-08-12|6102432|\"5cebb5b671a423443563bbd50f9b151f\"",
         "url": "https://api.mumuplayer.com/api/dl/win?channel=gw-overseas12",
-        "fileName": "MuMu_6.0.2_15uml2SC.exe",
+        "fileName": "MuMu_6.0.2_15A37omC.exe",
         "installerType": "exe",
         "silentArgs": null,
         "sha256": null,
@@ -4143,13 +4143,13 @@
       },
       "tab": "games",
       "release": {
-        "version": "2026-12-17",
+        "version": "2026-12-18",
         "url": "https://github.com/Vita3K/Vita3K/releases/download/continuous/windows-latest.zip",
         "fileName": "windows-latest.zip",
         "installerType": "zip",
         "silentArgs": null,
         "sha256": null,
-        "size": 38548848
+        "size": 38580044
       }
     },
     {
@@ -4258,12 +4258,12 @@
       },
       "tab": "games",
       "release": {
-        "version": "0.8.140",
-        "url": "https://github.com/xemu-project/xemu/releases/download/v0.8.140/xemu-win-x86_64-release.zip",
+        "version": "0.8.141",
+        "url": "https://github.com/xemu-project/xemu/releases/download/v0.8.141/xemu-win-x86_64-release.zip",
         "fileName": "xemu-win-x86_64-release.zip",
         "installerType": "zip",
         "silentArgs": null,
-        "sha256": "16032d96f752ef9c7b7872b5341800914497f0695ec47640fe0c1a404fb2c896"
+        "sha256": "41e17e305b5b3e80d3a6d4336000077b362a2e38689684fd682a87090682a1c5"
       }
     },
     {
