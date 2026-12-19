@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-18T06:13:13.577Z",
+  "generatedAt": "2026-12-19T05:55:15.881Z",
   "tabs": [
     {
       "id": "free",
@@ -354,15 +354,15 @@
       },
       "tab": "free",
       "release": {
-        "version": "159.1.101.66",
-        "url": "https://github.com/brave/brave-browser/releases/download/v1.101.66/BraveBrowserStandaloneSetup.exe",
+        "version": "159.1.101.67",
+        "url": "https://github.com/brave/brave-browser/releases/download/v1.101.67/BraveBrowserStandaloneSetup.exe",
         "fileName": "BraveBrowserStandaloneSetup.exe",
         "installerType": "exe",
         "silentArgs": [
           "/silent",
           "/install"
         ],
-        "sha256": "6c5ce08fb17f78d7470f7da6e767f49fb49d23d94b6d1f8aa8592d30cbb4bb65"
+        "sha256": "04e300566321371f17d416515f7b0b26855ae71ce173e7a4c45ff0a6b4cc5a27"
       }
     },
     {
@@ -454,8 +454,8 @@
       },
       "tab": "free",
       "release": {
-        "version": "1.25.1b",
-        "url": "https://github.com/zen-browser/desktop/releases/download/1.25.1b/zen.installer.exe",
+        "version": "1.27b",
+        "url": "https://github.com/zen-browser/desktop/releases/download/1.27b/zen.installer.exe",
         "fileName": "zen.installer.exe",
         "installerType": "nullsoft",
         "silentArgs": [
@@ -463,7 +463,7 @@
           "/PreventRebootRequired=true",
           "/DesktopShortcut=false"
         ],
-        "sha256": "ac226b7cf93a8bd4fe428b478a30ef3bdf0885c441fe70f46a3641d3e490476a"
+        "sha256": "bc05cf0804a07588e155ebe148a7b7382b1b458aab5466c7ff6e88efcf4815e4"
       }
     },
     {
@@ -748,12 +748,12 @@
       },
       "tab": "free",
       "release": {
-        "version": "1.0.9274",
-        "url": "https://stable.dl2.discordapp.net/distro/app/stable/win/x64/1.0.9274/DiscordSetup.exe",
+        "version": "1.0.9275",
+        "url": "https://stable.dl2.discordapp.net/distro/app/stable/win/x64/1.0.9275/DiscordSetup.exe",
         "fileName": "DiscordSetup.exe",
         "installerType": "exe",
         "silentArgs": null,
-        "sha256": "8cd197b8fdc0620dbf7aa15484bdd68f63536bce7ce6e290e301742de47bcb1e"
+        "sha256": "03e2179416784ed9b181bec6dbc15ef8e451f2dfa69b2c81ebbb97dae7b892de"
       }
     },
     {
@@ -827,14 +827,14 @@
       },
       "tab": "free",
       "release": {
-        "version": "8.39.1",
-        "url": "https://updates.signal.org/desktop/signal-desktop-win-8.39.1.exe",
-        "fileName": "signal-desktop-win-8.39.1.exe",
+        "version": "8.39.3",
+        "url": "https://updates.signal.org/desktop/signal-desktop-win-8.39.3.exe",
+        "fileName": "signal-desktop-win-8.39.3.exe",
         "installerType": "nullsoft",
         "silentArgs": [
           "/S"
         ],
-        "sha256": "24d9329fee1cb484d132384846a7984d2ef1d33f410e788130740ed1e80f7a3d"
+        "sha256": "bbf3fade5baabc570c6285cbebcd5c1e54459affa9ef51fc92c0f6826d93b1da"
       }
     },
     {
@@ -1211,12 +1211,12 @@
       },
       "tab": "free",
       "release": {
-        "version": "9.20.0",
-        "url": "https://download.calibre-ebook.com/9.20.0/calibre-64bit-9.20.0.msi",
-        "fileName": "calibre-64bit-9.20.0.msi",
+        "version": "9.21.0",
+        "url": "https://download.calibre-ebook.com/9.21.0/calibre-64bit-9.21.0.msi",
+        "fileName": "calibre-64bit-9.21.0.msi",
         "installerType": "wix",
         "silentArgs": null,
-        "sha256": "bfc1e32611813f39241e297ad90c174cf80b27cda0003cbde904dbd19e20ca3b"
+        "sha256": "7cf0b104dc427adebd89284b6d3324da687be29a14a956ec734c14557d9d682c"
       }
     },
     {
@@ -1280,9 +1280,9 @@
       },
       "tab": "free",
       "release": {
-        "version": "1.151.0",
-        "url": "https://vscode.download.prss.microsoft.com/dbazure/download/stable/b0a88f1ae0e77a6c2f8c67a67ff4f514ab307a97/VSCodeSetup-x64-1.151.0.exe",
-        "fileName": "VSCodeSetup-x64-1.151.0.exe",
+        "version": "1.151.1",
+        "url": "https://vscode.download.prss.microsoft.com/dbazure/download/stable/5333c1dd678257d8b3d71cbd683e0923ad2d3d0d/VSCodeSetup-x64-1.151.1.exe",
+        "fileName": "VSCodeSetup-x64-1.151.1.exe",
         "installerType": "inno",
         "silentArgs": [
           "/VERYSILENT",
@@ -1290,7 +1290,7 @@
           "/NORESTART",
           "/SP-"
         ],
-        "sha256": "e679f09593b6cb65f278ba9d71a82731e650545e487bd554365961d3b907a044"
+        "sha256": "1b9d5c767e96a95ac0353b98574635d33c7e90a0323e51bd4f896fa3277ac40b"
       }
     },
     {
@@ -1511,12 +1511,12 @@
       },
       "tab": "free",
       "release": {
-        "version": "1.25.3131.0",
-        "url": "https://github.com/microsoft/terminal/releases/download/v1.25.3131.0/Microsoft.WindowsTerminal_1.25.3131.0_8wekyb3d8bbwe.msixbundle",
-        "fileName": "Microsoft.WindowsTerminal_1.25.3131.0_8wekyb3d8bbwe.msixbundle",
+        "version": "1.25.3521.0",
+        "url": "https://github.com/microsoft/terminal/releases/download/v1.25.3521.0/Microsoft.WindowsTerminal_1.25.3521.0_8wekyb3d8bbwe.msixbundle",
+        "fileName": "Microsoft.WindowsTerminal_1.25.3521.0_8wekyb3d8bbwe.msixbundle",
         "installerType": "msix",
         "silentArgs": null,
-        "sha256": "86da5797d0cd1c5fb6f93391517ee13b4fad546c8aa31c7cd46d26684dd6d72f"
+        "sha256": "f348822b94bc54c5c79af65c5061814ef760090e5809c344d9d2570a03147b96"
       }
     },
     {
@@ -1605,14 +1605,14 @@
       },
       "tab": "free",
       "release": {
-        "version": "12.41.3",
-        "url": "https://dl.pstmn.io/download/version/12.41.3/windows_64",
+        "version": "12.41.7",
+        "url": "https://dl.pstmn.io/download/version/12.41.7/windows_64",
         "fileName": "windows_64.exe",
         "installerType": "exe",
         "silentArgs": [
           "--silent"
         ],
-        "sha256": "ddeb6606bec8d540096b87673b23a5725d346cd02aa9fa58f314324bc44966e7"
+        "sha256": "feffa4738a014055e3667bac054cd8c8dce07edda3600dc5361640380b6ece11"
       }
     },
     {
@@ -1746,9 +1746,9 @@
       },
       "tab": "free",
       "release": {
-        "version": "3.35.4",
-        "url": "https://downloads.cursor.com/production/212f328bc5d0111a7380463c78912885b648b440/win32/x64/system-setup/CursorSetup-x64-3.35.4.exe",
-        "fileName": "CursorSetup-x64-3.35.4.exe",
+        "version": "3.35.11",
+        "url": "https://downloads.cursor.com/production/5f33098fd15d430a926ed47b4670d4ee2d1ee805/win32/x64/system-setup/CursorSetup-x64-3.35.11.exe",
+        "fileName": "CursorSetup-x64-3.35.11.exe",
         "installerType": "inno",
         "silentArgs": [
           "/VERYSILENT",
@@ -1756,7 +1756,7 @@
           "/NORESTART",
           "/SP-"
         ],
-        "sha256": "f85d41b328882f5ee5142df488e0ac8c5788e0653358cfdf63b3db721b961a7a"
+        "sha256": "9202611efab993d6cc30a46c3f4446e5edae88b3c289c43754230a271562ed25"
       }
     },
     {
@@ -2452,9 +2452,9 @@
       },
       "tab": "free",
       "release": {
-        "version": "20.2.0",
-        "url": "https://files2.codecguide.com/K-Lite_Codec_Pack_2020_Standard.exe",
-        "fileName": "K-Lite_Codec_Pack_2020_Standard.exe",
+        "version": "20.3.0",
+        "url": "https://files2.codecguide.com/K-Lite_Codec_Pack_2030_Standard.exe",
+        "fileName": "K-Lite_Codec_Pack_2030_Standard.exe",
         "installerType": "inno",
         "silentArgs": [
           "/VERYSILENT",
@@ -2739,7 +2739,7 @@
         "silentArgs": [
           "/S"
         ],
-        "sha256": "e6f18b9e6545c9737f1437856d2d5cd9d5dad09ab00eb281ff519ead83b83aa6"
+        "sha256": "457347f6124a759208e3a24425351c864072be8394b0c8ea55b1efa7b8730d12"
       }
     },
     {
@@ -3511,12 +3511,12 @@
       },
       "tab": "free",
       "release": {
-        "version": "10.0.906.0",
-        "url": "https://github.com/d2phap/ImageGlass/releases/download/10.0.6.906/ImageGlass_10.0.6.906_win-x64.msix",
-        "fileName": "ImageGlass_10.0.6.906_win-x64.msix",
+        "version": "10.1.0.1221",
+        "url": "https://github.com/d2phap/ImageGlass/releases/download/10.1.0.1221/ImageGlass_10.1.0.1221_win-x64.msix",
+        "fileName": "ImageGlass_10.1.0.1221_win-x64.msix",
         "installerType": "msix",
         "silentArgs": null,
-        "sha256": "c83592c7c79dbfa492aed7e1385051eb14a29eb69bba05ddeb15ac051f48ebc5"
+        "sha256": "016fe76cba7ab119a815a55af9ce954878c003fd3697d1fb3e5a27a87a3cbde6"
       }
     },
     {
@@ -3916,7 +3916,7 @@
         "version": "6.0.2",
         "build": "2026-08-12|6102432|\"5cebb5b671a423443563bbd50f9b151f\"",
         "url": "https://api.mumuplayer.com/api/dl/win?channel=gw-overseas12",
-        "fileName": "MuMu_6.0.2_15A37omC.exe",
+        "fileName": "MuMu_6.0.2_15FP7KqC.exe",
         "installerType": "exe",
         "silentArgs": null,
         "sha256": null,
@@ -3964,14 +3964,14 @@
       },
       "tab": "games",
       "release": {
-        "version": "2026-12-09",
-        "build": "2026-12-09|138197248|\"6b18afc9-83cb900\"",
+        "version": "2026-11-11",
+        "build": "2026-11-11|139060480|\"6af4252c-849e500\"",
         "url": "https://www.memuplay.com/download-en.php?file_name=Download-MEmu-Setup&from=official_release",
         "fileName": "MEmu-Setup.exe",
         "installerType": "exe",
         "silentArgs": null,
         "sha256": null,
-        "size": 138197248
+        "size": 139060480
       }
     },
     {
@@ -4143,13 +4143,13 @@
       },
       "tab": "games",
       "release": {
-        "version": "2026-12-18",
+        "version": "2026-12-19",
         "url": "https://github.com/Vita3K/Vita3K/releases/download/continuous/windows-latest.zip",
         "fileName": "windows-latest.zip",
         "installerType": "zip",
         "silentArgs": null,
         "sha256": null,
-        "size": 38580044
+        "size": 38582876
       }
     },
     {
