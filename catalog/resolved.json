@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-20T05:53:34.150Z",
+  "generatedAt": "2026-12-21T06:52:17.713Z",
   "tabs": [
     {
       "id": "free",
@@ -647,13 +647,13 @@
       },
       "tab": "free",
       "release": {
-        "version": "6.2.0",
+        "version": "6.2.1",
         "url": "https://github.com/lamquangminh/EVKey/releases/download/Release/EVKey.zip",
         "fileName": "EVKey.zip",
         "installerType": "zip",
         "silentArgs": null,
         "sha256": null,
-        "size": 1090842
+        "size": 1104077
       }
     },
     {
@@ -1187,14 +1187,14 @@
       },
       "tab": "free",
       "release": {
-        "version": "3.7.24",
-        "url": "https://github.com/laurent22/joplin/releases/download/v3.7.24/Joplin-Setup-3.7.24.exe",
-        "fileName": "Joplin-Setup-3.7.24.exe",
+        "version": "3.7.27",
+        "url": "https://github.com/laurent22/joplin/releases/download/v3.7.27/Joplin-Setup-3.7.27.exe",
+        "fileName": "Joplin-Setup-3.7.27.exe",
         "installerType": "nullsoft",
         "silentArgs": [
           "/S"
         ],
-        "sha256": "9b528527bf24c4657c35052309437d2798c2ab38f80e32b66f0dedb8daeb3ec9"
+        "sha256": "b05fc4b5655ff0710163901b6753ab2dff85afbbfa95462b447afe0ac995f947"
       }
     },
     {
@@ -1629,14 +1629,14 @@
       },
       "tab": "free",
       "release": {
-        "version": "26.3.0",
-        "url": "https://github.com/dbeaver/dbeaver/releases/download/26.3.0/dbeaver-ce-26.3.0-windows-x86_64.exe",
-        "fileName": "dbeaver-ce-26.3.0-windows-x86_64.exe",
+        "version": "26.3.1",
+        "url": "https://github.com/dbeaver/dbeaver/releases/download/26.3.1/dbeaver-ce-26.3.1-windows-x86_64.exe",
+        "fileName": "dbeaver-ce-26.3.1-windows-x86_64.exe",
         "installerType": "nullsoft",
         "silentArgs": [
           "/S"
         ],
-        "sha256": "f424af7d2b86857f7ad5b10c070ca5260f8f6ef0d53196ed6433b1104630868d"
+        "sha256": "2a637e912596569340cacdc53d03bb1812e4b1265f4f33a5119d733fa204d4d2"
       }
     },
     {
@@ -2338,14 +2338,14 @@
       },
       "tab": "free",
       "release": {
-        "version": "5.0.0.5385",
-        "url": "https://github.com/rainmeter/rainmeter/releases/download/v5.0.0.5385/Rainmeter-5.0.exe",
-        "fileName": "Rainmeter-5.0.exe",
+        "version": "5.0.1.5402",
+        "url": "https://github.com/rainmeter/rainmeter/releases/download/v5.0.1.5402/Rainmeter-5.0.1.exe",
+        "fileName": "Rainmeter-5.0.1.exe",
         "installerType": "nullsoft",
         "silentArgs": [
           "/S"
         ],
-        "sha256": "2282294f775ee9c3f26ff9f4dc0ff155e795011c0b52569d6e1fa50ba52bd1ec"
+        "sha256": "c03d776519863cf9e73a56cbce4316f34604834f5fe9af791f2d6946d7c98120"
       }
     },
     {
@@ -2552,14 +2552,14 @@
       },
       "tab": "free",
       "release": {
-        "version": "1.11.2",
-        "url": "https://github.com/HandBrake/HandBrake/releases/download/1.11.2/HandBrake-1.11.2-x86_64-Win_GUI.exe",
-        "fileName": "HandBrake-1.11.2-x86_64-Win_GUI.exe",
+        "version": "1.12.0",
+        "url": "https://github.com/HandBrake/HandBrake/releases/download/1.12.0/HandBrake-1.12.0-x86_64-Win_GUI.exe",
+        "fileName": "HandBrake-1.12.0-x86_64-Win_GUI.exe",
         "installerType": "nullsoft",
         "silentArgs": [
           "/S"
         ],
-        "sha256": "6becb8e5a041941d5f2fd6fe83c66fc15b2b16190e2e79f5ad47eb4cd18df8cd"
+        "sha256": "11935f48c0b8414c8ff944e3e24e19783980493522a0853f70e44f2e8bfdca67"
       }
     },
     {
@@ -2985,7 +2985,7 @@
       },
       "tab": "licensed",
       "release": {
-        "version": "6.43.20",
+        "version": "6.43.21.1",
         "url": "https://download.internetdownloadmanager.com/idman643build20.exe",
         "fileName": "idman643build20.exe",
         "installerType": "exe",
@@ -3916,7 +3916,7 @@
         "version": "6.0.2",
         "build": "2026-08-12|6102432|\"5cebb5b671a423443563bbd50f9b151f\"",
         "url": "https://api.mumuplayer.com/api/dl/win?channel=gw-overseas12",
-        "fileName": "MuMu_6.0.2_15LFdUVC.exe",
+        "fileName": "MuMu_6.0.2_15RKwWrC.exe",
         "installerType": "exe",
         "silentArgs": null,
         "sha256": null,
@@ -3965,7 +3965,7 @@
       "tab": "games",
       "release": {
         "version": "2026-12-09",
-        "build": "2026-12-09|138197248|\"6b18afdb-83cb900\"",
+        "build": "2026-12-09|138197248|\"6b18afc9-83cb900\"",
         "url": "https://www.memuplay.com/download-en.php?file_name=Download-MEmu-Setup&from=official_release",
         "fileName": "MEmu-Setup.exe",
         "installerType": "exe",
@@ -4149,7 +4149,7 @@
         "installerType": "zip",
         "silentArgs": null,
         "sha256": null,
-        "size": 38587310
+        "size": 38596193
       }
     },
     {
