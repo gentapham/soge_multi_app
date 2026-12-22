@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-21T06:52:17.713Z",
+  "generatedAt": "2026-12-22T07:17:42.684Z",
   "tabs": [
     {
       "id": "free",
@@ -380,15 +380,15 @@
       },
       "tab": "free",
       "release": {
-        "version": "162.0.1",
-        "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/win64/en-US/Firefox%20Setup%20162.0.1.exe",
-        "fileName": "Firefox Setup 162.0.1.exe",
+        "version": "162.0.2",
+        "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.2/win64/en-US/Firefox%20Setup%20162.0.2.exe",
+        "fileName": "Firefox Setup 162.0.2.exe",
         "installerType": "nullsoft",
         "silentArgs": [
           "/S",
           "/PreventRebootRequired=true"
         ],
-        "sha256": "bddeb1a597f3019cb8229393c81b87e9e912f1a9b1ddd2989468ba7ed46bb4a9"
+        "sha256": "5c5920bc40f1bc130adfefa1a97ccf39153f9fac7ebcacbb40788f605a7d7b93"
       }
     },
     {
@@ -574,16 +574,16 @@
       },
       "tab": "free",
       "release": {
-        "version": "8.3.4191.59",
-        "url": "https://downloads.vivaldi.com/stable/Vivaldi.8.3.4191.59.x64.exe",
-        "fileName": "Vivaldi.8.3.4191.59.x64.exe",
+        "version": "8.3.4191.64",
+        "url": "https://downloads.vivaldi.com/stable/Vivaldi.8.3.4191.64.x64.exe",
+        "fileName": "Vivaldi.8.3.4191.64.x64.exe",
         "installerType": "exe",
         "silentArgs": [
           "--vivaldi-silent",
           "--do-not-launch-chrome",
           "--system-level"
         ],
-        "sha256": "f802f00bc8d30ecf16affd01c2efd17079b925b88d1f85621d41b8568ffe14cf"
+        "sha256": "952e1563de5f34b1769d0516a85c4708c73b5eec4e64b5a793370031f7d4ba1f"
       }
     },
     {
@@ -1233,14 +1233,14 @@
       },
       "tab": "free",
       "release": {
-        "version": "10.0.11",
-        "url": "https://download.zotero.org/client/release/10.0.11/Zotero-10.0.11_x64_setup.exe",
-        "fileName": "Zotero-10.0.11_x64_setup.exe",
+        "version": "11.0",
+        "url": "https://download.zotero.org/client/release/11.0/Zotero-11.0_x64_setup.exe",
+        "fileName": "Zotero-11.0_x64_setup.exe",
         "installerType": "nullsoft",
         "silentArgs": [
           "/S"
         ],
-        "sha256": "177cb20f844fb76ddd7d2cf83bbd7dc9c9919eddbef49d34eddde1c1f51bb25d"
+        "sha256": "76d3fffa1f9442a8919b0075504f78d3e53d355e2a9cd090abf472a533edba0b"
       }
     },
     {
@@ -1605,14 +1605,14 @@
       },
       "tab": "free",
       "release": {
-        "version": "12.41.7",
-        "url": "https://dl.pstmn.io/download/version/12.41.7/windows_64",
+        "version": "12.42.1",
+        "url": "https://dl.pstmn.io/download/version/12.42.1/windows_64",
         "fileName": "windows_64.exe",
         "installerType": "exe",
         "silentArgs": [
           "--silent"
         ],
-        "sha256": "feffa4738a014055e3667bac054cd8c8dce07edda3600dc5361640380b6ece11"
+        "sha256": "751e9636151887e2c74743f5417d362c89bdd7a4f11207e20db9a22bc028f256"
       }
     },
     {
@@ -2935,13 +2935,13 @@
       "tab": "licensed",
       "release": {
         "version": "Microsoft 365",
-        "build": "7329816",
+        "build": "7329808",
         "url": "https://c2rsetup.officeapps.live.com/c2r/download.aspx?ProductreleaseID=O365HomePremRetail&platform=x64&language=vi-vn&version=O16GA",
         "fileName": "OfficeSetup.exe",
         "installerType": "exe",
         "silentArgs": null,
         "sha256": null,
-        "size": 7329816
+        "size": 7329808
       }
     },
     {
@@ -3064,8 +3064,8 @@
       },
       "tab": "licensed",
       "release": {
-        "version": "9.9.1",
-        "url": "https://downloads.jam-software.de/treesize/archive/v9.9.1.2401/TreeSize-Setup.exe",
+        "version": "9.9.2",
+        "url": "https://downloads.jam-software.de/treesize/archive/v9.9.2.2405/TreeSize-Setup.exe",
         "fileName": "TreeSize-Setup.exe",
         "installerType": "inno",
         "silentArgs": [
@@ -3074,7 +3074,7 @@
           "/NORESTART",
           "/SP-"
         ],
-        "sha256": "8005e320671b67a2f72ac2b0b3b70853e55fa4a764c762a3a026ef4f4cde5319"
+        "sha256": "770f31570969fe739bcf823236ecfc8483addafa09caf1bb8de301676ed07b9c"
       }
     },
     {
@@ -3092,15 +3092,15 @@
       },
       "tab": "licensed",
       "release": {
-        "version": "5.8.2.430",
-        "url": "https://data-cdn.mbamupdates.com/web/mb5-setup-consumer/offline/mb5-setup-consumer-5.8.2.430-170.0.5833-1.0.117706.exe",
-        "fileName": "mb5-setup-consumer-5.8.2.430-170.0.5833-1.0.117706.exe",
+        "version": "5.8.3.438",
+        "url": "https://data-cdn.mbamupdates.com/web/mb5-setup-consumer/offline/mb5-setup-consumer-5.8.3.438-171.0.5841-1.0.118450.exe",
+        "fileName": "mb5-setup-consumer-5.8.3.438-171.0.5841-1.0.118450.exe",
         "installerType": "exe",
         "silentArgs": [
           "/VERYSILENT",
           "/NORESTART"
         ],
-        "sha256": "6d52ae48482a7f8b1517bda22512b7f4a2ba3a5e341e9d4ffa649df41fdf0ce8"
+        "sha256": "6d4bdf553b3b0b54cdabb9ee17d8cb8d356547447842e31c7287a699c414afcc"
       }
     },
     {
@@ -3484,9 +3484,9 @@
       },
       "tab": "free",
       "release": {
-        "version": "5.6.2",
-        "url": "https://github.com/darktable-org/darktable/releases/download/release-5.6.2/darktable-5.6.2-win64.exe",
-        "fileName": "darktable-5.6.2-win64.exe",
+        "version": "5.8.0",
+        "url": "https://github.com/darktable-org/darktable/releases/download/release-5.8.0/darktable-5.8.0-win64.exe",
+        "fileName": "darktable-5.8.0-win64.exe",
         "installerType": "inno",
         "silentArgs": [
           "/VERYSILENT",
@@ -3494,7 +3494,7 @@
           "/NORESTART",
           "/SP-"
         ],
-        "sha256": "7f7a1eabcd0a1b548dcfacac842c8203fc85a4175697fb09f90bb891c8931edd"
+        "sha256": "0ae2931bd4b073a044d310b8d3e4b9499f772ab93b0c9b40fa7275ea6d0a5b89"
       }
     },
     {
@@ -3916,7 +3916,7 @@
         "version": "6.0.2",
         "build": "2026-08-12|6102432|\"5cebb5b671a423443563bbd50f9b151f\"",
         "url": "https://api.mumuplayer.com/api/dl/win?channel=gw-overseas12",
-        "fileName": "MuMu_6.0.2_15RKwWrC.exe",
+        "fileName": "MuMu_6.0.2_15XHss4C.exe",
         "installerType": "exe",
         "silentArgs": null,
         "sha256": null,
@@ -4143,13 +4143,13 @@
       },
       "tab": "games",
       "release": {
-        "version": "2026-12-20",
+        "version": "2026-12-21",
         "url": "https://github.com/Vita3K/Vita3K/releases/download/continuous/windows-latest.zip",
         "fileName": "windows-latest.zip",
         "installerType": "zip",
         "silentArgs": null,
         "sha256": null,
-        "size": 38596193
+        "size": 38595825
       }
     },
     {
