@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-22T07:17:42.684Z",
+  "generatedAt": "2026-12-23T06:53:21.803Z",
   "tabs": [
     {
       "id": "free",
@@ -354,15 +354,15 @@
       },
       "tab": "free",
       "release": {
-        "version": "159.1.101.67",
-        "url": "https://github.com/brave/brave-browser/releases/download/v1.101.67/BraveBrowserStandaloneSetup.exe",
+        "version": "159.1.101.68",
+        "url": "https://github.com/brave/brave-browser/releases/download/v1.101.68/BraveBrowserStandaloneSetup.exe",
         "fileName": "BraveBrowserStandaloneSetup.exe",
         "installerType": "exe",
         "silentArgs": [
           "/silent",
           "/install"
         ],
-        "sha256": "04e300566321371f17d416515f7b0b26855ae71ce173e7a4c45ff0a6b4cc5a27"
+        "sha256": "9fe16c1b7b2b79555cf063bb63e21279860e68bb1325a0be560b36d38c983549"
       }
     },
     {
@@ -528,14 +528,14 @@
       },
       "tab": "free",
       "release": {
-        "version": "16.0.3",
-        "url": "https://archive.torproject.org/tor-package-archive/torbrowser/16.0.3/tor-browser-windows-x86_64-portable-16.0.3.exe",
-        "fileName": "tor-browser-windows-x86_64-portable-16.0.3.exe",
+        "version": "16.0.4",
+        "url": "https://archive.torproject.org/tor-package-archive/torbrowser/16.0.4/tor-browser-windows-x86_64-portable-16.0.4.exe",
+        "fileName": "tor-browser-windows-x86_64-portable-16.0.4.exe",
         "installerType": "nullsoft",
         "silentArgs": [
           "/S"
         ],
-        "sha256": "824eecb64bea43d9f312f375d8601563958493909ffd6c3f2372bcc13da5284a"
+        "sha256": "ef457b65ffcaeff5f5b54ca8e9c0feaf69e225dc1c571f508c6bf31472982578"
       }
     },
     {
@@ -600,15 +600,15 @@
       },
       "tab": "free",
       "release": {
-        "version": "142.0.6098.52",
-        "url": "https://get.geo.opera.com/pub/opera_gx/142.0.6098.52/win/Opera_GX_142.0.6098.52_Setup_x64.exe",
-        "fileName": "Opera_GX_142.0.6098.52_Setup_x64.exe",
+        "version": "142.0.6098.68",
+        "url": "https://get.geo.opera.com/pub/opera_gx/142.0.6098.68/win/Opera_GX_142.0.6098.68_Setup_x64.exe",
+        "fileName": "Opera_GX_142.0.6098.68_Setup_x64.exe",
         "installerType": "exe",
         "silentArgs": [
           "/silent",
           "/allusers=1"
         ],
-        "sha256": "91a2ba8336f454608b61a2d1f7872994b3410d287122313865bde09bd29b4a10"
+        "sha256": "ecd3bcca5431784ee1a7826a8a4fda0d3292b492c5cfe46880b3e043a2f4f9b9"
       }
     },
     {
@@ -720,9 +720,9 @@
       },
       "tab": "free",
       "release": {
-        "version": "7.5.3",
-        "url": "https://github.com/telegramdesktop/tdesktop/releases/download/v7.5.3/td-setup-win-x64-7.5.3.exe",
-        "fileName": "td-setup-win-x64-7.5.3.exe",
+        "version": "7.5.4",
+        "url": "https://github.com/telegramdesktop/tdesktop/releases/download/v7.5.4/td-setup-win-x64-7.5.4.exe",
+        "fileName": "td-setup-win-x64-7.5.4.exe",
         "installerType": "inno",
         "silentArgs": [
           "/VERYSILENT",
@@ -730,7 +730,7 @@
           "/NORESTART",
           "/SP-"
         ],
-        "sha256": "3df4528ec476a548120be47b2162107e28ad15401f7d0b758252b640a5973c6c"
+        "sha256": "ce0c2129bb1479eeb00ebe54e2c1a5a4aa0b07aeb64372a168b75e93803a3266"
       }
     },
     {
@@ -899,12 +899,12 @@
       },
       "tab": "free",
       "release": {
-        "version": "7.2.51704",
-        "url": "https://zoom.us/client/7.2.5.51704/ZoomInstallerFull.msi?archType=x64",
+        "version": "7.3.55624",
+        "url": "https://zoom.us/client/7.3.0.55624/ZoomInstallerFull.msi?archType=x64",
         "fileName": "ZoomInstallerFull.msi",
         "installerType": "msi",
         "silentArgs": null,
-        "sha256": "8e81e0d7dc401880c4cdfd14db8bed51308608b7aa67fa1e2ca31ccaa71cad93"
+        "sha256": "04b389e4f8bff57d3894878d12d380f41cdb31021e1c57e29403f2d0c5d2093b"
       }
     },
     {
@@ -921,12 +921,12 @@
       },
       "tab": "free",
       "release": {
-        "version": "26334.1703.5459.7547",
-        "url": "https://teamsinstaller.public.onecdn.static.microsoft/production-windows-x64/26334.1703.5459.7547/MSTeams-x64.msix",
+        "version": "26334.1708.5530.6563",
+        "url": "https://teamsinstaller.public.onecdn.static.microsoft/production-windows-x64/26334.1708.5530.6563/MSTeams-x64.msix",
         "fileName": "MSTeams-x64.msix",
         "installerType": "msix",
         "silentArgs": null,
-        "sha256": "ac92373d140d218d6ef4a6f4f0e55d6cb1c08eca83ab2f2fa93fcaef428734e0"
+        "sha256": "90b25d3b8efcce184c7c394d733335ae2ee1bfba46d4cffcec278b298da90200"
       }
     },
     {
@@ -943,14 +943,14 @@
       },
       "tab": "free",
       "release": {
-        "version": "15.85.3",
-        "url": "https://download.teamviewer.com/download/version_15x/TeamViewer_Setup_x64_15.85.3.exe",
-        "fileName": "TeamViewer_Setup_x64_15.85.3.exe",
+        "version": "15.85.6",
+        "url": "https://download.teamviewer.com/download/version_15x/TeamViewer_Setup_x64_15.85.6.exe",
+        "fileName": "TeamViewer_Setup_x64_15.85.6.exe",
         "installerType": "nullsoft",
         "silentArgs": [
           "/S"
         ],
-        "sha256": "d531e66c2c9991645dbbb8af0e9b91d8f024f0e90e478c7d5f1a4335ab19d476"
+        "sha256": "353bb12254940aba1f17408b828827f8eecf4c20651d79aec7df01ebda4dc9b4"
       }
     },
     {
@@ -968,12 +968,12 @@
       },
       "tab": "free",
       "release": {
-        "version": "26.8.3.1",
-        "url": "https://download.documentfoundation.org/libreoffice/stable/26.8.3/win/x86_64/LibreOffice_26.8.3_Win_x86-64.msi",
-        "fileName": "LibreOffice_26.8.3_Win_x86-64.msi",
+        "version": "26.8.4.1",
+        "url": "https://download.documentfoundation.org/libreoffice/stable/26.8.4/win/x86_64/LibreOffice_26.8.4_Win_x86-64.msi",
+        "fileName": "LibreOffice_26.8.4_Win_x86-64.msi",
         "installerType": "msi",
         "silentArgs": null,
-        "sha256": "0e6918c273eabbdbbd800ee0dacbbf130a14c13c2e4cec861b06dd59e015bf94"
+        "sha256": "ee44cbdb322e78eb730ccc4f6a3363443f71918b8ac7970dd3297a44da4588db"
       }
     },
     {
@@ -1511,12 +1511,12 @@
       },
       "tab": "free",
       "release": {
-        "version": "1.25.3521.0",
-        "url": "https://github.com/microsoft/terminal/releases/download/v1.25.3521.0/Microsoft.WindowsTerminal_1.25.3521.0_8wekyb3d8bbwe.msixbundle",
-        "fileName": "Microsoft.WindowsTerminal_1.25.3521.0_8wekyb3d8bbwe.msixbundle",
+        "version": "1.25.3551.0",
+        "url": "https://github.com/microsoft/terminal/releases/download/v1.25.3551.0/Microsoft.WindowsTerminal_1.25.3551.0_8wekyb3d8bbwe.msixbundle",
+        "fileName": "Microsoft.WindowsTerminal_1.25.3551.0_8wekyb3d8bbwe.msixbundle",
         "installerType": "msix",
         "silentArgs": null,
-        "sha256": "f348822b94bc54c5c79af65c5061814ef760090e5809c344d9d2570a03147b96"
+        "sha256": "c55eefd61f33dd4c5d76308de5894d38e117c75ea5f47837cfba760ff3b32854"
       }
     },
     {
@@ -1605,14 +1605,14 @@
       },
       "tab": "free",
       "release": {
-        "version": "12.42.1",
-        "url": "https://dl.pstmn.io/download/version/12.42.1/windows_64",
+        "version": "12.42.3",
+        "url": "https://dl.pstmn.io/download/version/12.42.3/windows_64",
         "fileName": "windows_64.exe",
         "installerType": "exe",
         "silentArgs": [
           "--silent"
         ],
-        "sha256": "751e9636151887e2c74743f5417d362c89bdd7a4f11207e20db9a22bc028f256"
+        "sha256": "828769e434ba9c6a0bd3d378a2fb7a09bd885d6f811d9ed0057b056b853d564a"
       }
     },
     {
@@ -1746,9 +1746,9 @@
       },
       "tab": "free",
       "release": {
-        "version": "3.35.11",
-        "url": "https://downloads.cursor.com/production/5f33098fd15d430a926ed47b4670d4ee2d1ee805/win32/x64/system-setup/CursorSetup-x64-3.35.11.exe",
-        "fileName": "CursorSetup-x64-3.35.11.exe",
+        "version": "3.35.19",
+        "url": "https://downloads.cursor.com/production/ce2cef4f36f84f4b6763c85bedfaa51fca51ce9c/win32/x64/system-setup/CursorSetup-x64-3.35.19.exe",
+        "fileName": "CursorSetup-x64-3.35.19.exe",
         "installerType": "inno",
         "silentArgs": [
           "/VERYSILENT",
@@ -1756,7 +1756,7 @@
           "/NORESTART",
           "/SP-"
         ],
-        "sha256": "9202611efab993d6cc30a46c3f4446e5edae88b3c289c43754230a271562ed25"
+        "sha256": "d155046a08d3dab3dc8d151144422bc4f3c8167885360afa22731724064c62c7"
       }
     },
     {
@@ -1921,9 +1921,9 @@
       },
       "tab": "free",
       "release": {
-        "version": "289",
-        "url": "https://github.com/Rem0o/FanControl.Releases/releases/download/V289/FanControl_289_net_10_0_Installer.exe",
-        "fileName": "FanControl_289_net_10_0_Installer.exe",
+        "version": "290",
+        "url": "https://github.com/Rem0o/FanControl.Releases/releases/download/V290/FanControl_290_net_10_0_Installer.exe",
+        "fileName": "FanControl_290_net_10_0_Installer.exe",
         "installerType": "inno",
         "silentArgs": [
           "/VERYSILENT",
@@ -1931,7 +1931,7 @@
           "/NORESTART",
           "/SP-"
         ],
-        "sha256": "0ce682631de20d5f8c467d68b3d30bd1a1ecf7800fec8d4832b301f42cd00cc8"
+        "sha256": "e6588dd67f545917892a71f19b7489a3503777d31064ecedf6e18d7e24220cba"
       }
     },
     {
@@ -1975,9 +1975,9 @@
       },
       "tab": "free",
       "release": {
-        "version": "8.60",
-        "url": "https://www.sac.sk/download/utildiag/hwi_860x.exe",
-        "fileName": "hwi_860x.exe",
+        "version": "8.70",
+        "url": "https://www.sac.sk/download/utildiag/hwi_870x.exe",
+        "fileName": "hwi_870x.exe",
         "installerType": "inno",
         "silentArgs": [
           "/VERYSILENT",
@@ -2024,15 +2024,15 @@
       },
       "tab": "free",
       "release": {
-        "version": "0.102.3290",
-        "url": "https://github.com/microsoft/PowerToys/releases/download/v0.102.3290/PowerToysSetup-0.102.3290.0-x64.exe",
-        "fileName": "PowerToysSetup-0.102.3290.0-x64.exe",
+        "version": "0.103.3551",
+        "url": "https://github.com/microsoft/PowerToys/releases/download/v0.103.3551/PowerToysSetup-0.103.3551.0-x64.exe",
+        "fileName": "PowerToysSetup-0.103.3551.0-x64.exe",
         "installerType": "burn",
         "silentArgs": [
           "/quiet",
           "/norestart"
         ],
-        "sha256": "7ec1e8a10b32f663cb665eee0ecacebefad06e45ec332ad77846e67dd298ac28"
+        "sha256": "6ec94b191a316722beb02034fb001b7b6e1304cb77ddfceac946708e9336149e"
       }
     },
     {
@@ -2732,14 +2732,14 @@
       },
       "tab": "free",
       "release": {
-        "version": "2.26.4",
-        "url": "https://www.foobar2000.org/files/foobar2000-x64_v2.26.4.exe",
-        "fileName": "foobar2000-x64_v2.26.4.exe",
+        "version": "2.26.5",
+        "url": "https://www.foobar2000.org/files/foobar2000-x64_v2.26.5.exe",
+        "fileName": "foobar2000-x64_v2.26.5.exe",
         "installerType": "nullsoft",
         "silentArgs": [
           "/S"
         ],
-        "sha256": "457347f6124a759208e3a24425351c864072be8394b0c8ea55b1efa7b8730d12"
+        "sha256": "96a88d75997dc5649e5396d14c314c2462d9df518c00334ba8b39aaaf2bd7d7d"
       }
     },
     {
@@ -3314,8 +3314,8 @@
       },
       "tab": "games",
       "release": {
-        "version": "2026-12-03",
-        "build": "2026-12-03|146615920|\"93ac272435f29c4c78c51fec5a0e0b5a-18\"",
+        "version": "2026-12-23",
+        "build": "2026-12-23|146684896|\"eed9208f94d2b365b4384cc377a8a367-18\"",
         "url": "https://cdn-nexus.vnggames.com/launcher/installer/mainsite/Level%20Up%20-%20Installer.exe",
         "fileName": "Level Up - Installer.exe",
         "installerType": "nullsoft",
@@ -3323,7 +3323,7 @@
           "/S"
         ],
         "sha256": null,
-        "size": 146615920
+        "size": 146684896
       }
     },
     {
@@ -3916,7 +3916,7 @@
         "version": "6.0.2",
         "build": "2026-08-12|6102432|\"5cebb5b671a423443563bbd50f9b151f\"",
         "url": "https://api.mumuplayer.com/api/dl/win?channel=gw-overseas12",
-        "fileName": "MuMu_6.0.2_15XHss4C.exe",
+        "fileName": "MuMu_6.0.2_163rQP9C.exe",
         "installerType": "exe",
         "silentArgs": null,
         "sha256": null,
@@ -3964,14 +3964,14 @@
       },
       "tab": "games",
       "release": {
-        "version": "2026-12-09",
-        "build": "2026-12-09|138197248|\"6b18afc9-83cb900\"",
+        "version": "2026-12-17",
+        "build": "2026-12-17|127910656|\"6b233aef-79fc300\"",
         "url": "https://www.memuplay.com/download-en.php?file_name=Download-MEmu-Setup&from=official_release",
         "fileName": "MEmu-Setup.exe",
         "installerType": "exe",
         "silentArgs": null,
         "sha256": null,
-        "size": 138197248
+        "size": 127910656
       }
     },
     {
@@ -4101,12 +4101,12 @@
       "tab": "games",
       "launch": "PPSSPPWindows64.exe",
       "release": {
-        "version": "2.0.1",
-        "url": "https://github.com/hrydgard/ppsspp/releases/download/v2.0.1/PPSSPP-v2.0.1-Windows-x64.zip",
-        "fileName": "PPSSPP-v2.0.1-Windows-x64.zip",
+        "version": "2.0.2",
+        "url": "https://github.com/hrydgard/ppsspp/releases/download/v2.0.2/PPSSPP-v2.0.2-Windows-x64.zip",
+        "fileName": "PPSSPP-v2.0.2-Windows-x64.zip",
         "installerType": "zip",
         "silentArgs": null,
-        "sha256": "99cf39eb734f3815cbaa777478f4f72b1c3c689a28dd37af11f77b6b4b010157"
+        "sha256": "2daea2ef643667d199978168d4a45d15dea50a37d0136a6f5283a68855250b0c"
       }
     },
     {
@@ -4143,13 +4143,13 @@
       },
       "tab": "games",
       "release": {
-        "version": "2026-12-21",
+        "version": "2026-12-22",
         "url": "https://github.com/Vita3K/Vita3K/releases/download/continuous/windows-latest.zip",
         "fileName": "windows-latest.zip",
         "installerType": "zip",
         "silentArgs": null,
         "sha256": null,
-        "size": 38595825
+        "size": 38594939
       }
     },
     {
