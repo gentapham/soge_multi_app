@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-23T06:53:21.803Z",
+  "generatedAt": "2026-12-24T07:01:06.813Z",
   "tabs": [
     {
       "id": "free",
@@ -1746,9 +1746,9 @@
       },
       "tab": "free",
       "release": {
-        "version": "3.35.19",
-        "url": "https://downloads.cursor.com/production/ce2cef4f36f84f4b6763c85bedfaa51fca51ce9c/win32/x64/system-setup/CursorSetup-x64-3.35.19.exe",
-        "fileName": "CursorSetup-x64-3.35.19.exe",
+        "version": "3.36.4",
+        "url": "https://downloads.cursor.com/production/5bc9968f8fd296fb222e9752a5194c9ae05aa76c/win32/x64/system-setup/CursorSetup-x64-3.36.4.exe",
+        "fileName": "CursorSetup-x64-3.36.4.exe",
         "installerType": "inno",
         "silentArgs": [
           "/VERYSILENT",
@@ -1756,7 +1756,7 @@
           "/NORESTART",
           "/SP-"
         ],
-        "sha256": "d155046a08d3dab3dc8d151144422bc4f3c8167885360afa22731724064c62c7"
+        "sha256": "2fc8746591a6889ce7b9acfd638a988dad299795cceeb83fbed406fba9b1e0e1"
       }
     },
     {
@@ -2198,14 +2198,14 @@
         "en": "Find & install missing drivers. Open source."
       },
       "tab": "free",
-      "launch": "SDIO_x64_R891.exe",
+      "launch": "SDIO_x64_R898.exe",
       "release": {
-        "version": "2.0.8.891",
-        "url": "https://www.glenn.delahoy.com/downloads/sdio/SDIO_2.0.8.891.zip",
-        "fileName": "SDIO_2.0.8.891.zip",
+        "version": "2.0.10.898",
+        "url": "https://www.glenn.delahoy.com/downloads/sdio/SDIO_2.0.10.898.zip",
+        "fileName": "SDIO_2.0.10.898.zip",
         "installerType": "zip",
         "silentArgs": null,
-        "sha256": "96f48d84d97ebda6e60fd67c45eaf388ae7d3b3db8e171d3c5d7e5381065ba89"
+        "sha256": "a1b8a52c453be538457b9d3b74deefc5eda22943e8b19c62a610e60ac8cef6b1"
       }
     },
     {
@@ -2338,14 +2338,14 @@
       },
       "tab": "free",
       "release": {
-        "version": "5.0.1.5402",
-        "url": "https://github.com/rainmeter/rainmeter/releases/download/v5.0.1.5402/Rainmeter-5.0.1.exe",
-        "fileName": "Rainmeter-5.0.1.exe",
+        "version": "5.0.2.5423",
+        "url": "https://github.com/rainmeter/rainmeter/releases/download/v5.0.2.5423/Rainmeter-5.0.2.exe",
+        "fileName": "Rainmeter-5.0.2.exe",
         "installerType": "nullsoft",
         "silentArgs": [
           "/S"
         ],
-        "sha256": "c03d776519863cf9e73a56cbce4316f34604834f5fe9af791f2d6946d7c98120"
+        "sha256": "949d14cdae5c8713f0cf2e6f856334e65d3e6c623e85cadbf62a20002e2d3478"
       }
     },
     {
@@ -2682,14 +2682,14 @@
       },
       "tab": "free",
       "release": {
-        "version": "10.0.0.4298",
-        "url": "https://sf16-web-tos-buz.capcutstatic.com/obj/capcut-web-buz-sg/packages/CapCut_10_0_0_4298_capcutpc_0_creatortool.exe",
-        "fileName": "CapCut_10_0_0_4298_capcutpc_0_creatortool.exe",
+        "version": "10.1.0.4336",
+        "url": "https://sf16-web-tos-buz.capcutstatic.com/obj/capcut-web-buz-sg/packages/CapCut_10_1_0_4336_capcutpc_0_creatortool.exe",
+        "fileName": "CapCut_10_1_0_4336_capcutpc_0_creatortool.exe",
         "installerType": "exe",
         "silentArgs": [
           "/silent_install=1"
         ],
-        "sha256": "caa8bd7d69dc39b981400c0655509abc1d59f75f0102da0134cbec35ebc0d7b3"
+        "sha256": "533880d5f2298f04f83180372b83eb8babf2fc2530332d444a6bee482f32e1a0"
       }
     },
     {
@@ -2880,14 +2880,14 @@
       },
       "tab": "free",
       "release": {
-        "version": "2.7.1",
-        "url": "https://github.com/agalwood/Motrix/releases/download/v2.7.1/Motrix-Setup-2.7.1.exe",
-        "fileName": "Motrix-Setup-2.7.1.exe",
+        "version": "2.7.2",
+        "url": "https://github.com/agalwood/Motrix/releases/download/v2.7.2/Motrix-Setup-2.7.2.exe",
+        "fileName": "Motrix-Setup-2.7.2.exe",
         "installerType": "nullsoft",
         "silentArgs": [
           "/S"
         ],
-        "sha256": "edd946bb4c889f543dde37bae1135b83f38b8863706e8d6ad9f99277b07243de"
+        "sha256": "1d6e2f37d15a23a8c853f30e5a48cebbc7f63b1ad35c71b72997684d725ae8d1"
       }
     },
     {
@@ -3916,7 +3916,7 @@
         "version": "6.0.2",
         "build": "2026-08-12|6102432|\"5cebb5b671a423443563bbd50f9b151f\"",
         "url": "https://api.mumuplayer.com/api/dl/win?channel=gw-overseas12",
-        "fileName": "MuMu_6.0.2_163rQP9C.exe",
+        "fileName": "MuMu_6.0.2_169kkjRC.exe",
         "installerType": "exe",
         "silentArgs": null,
         "sha256": null,
@@ -4121,13 +4121,13 @@
       },
       "tab": "games",
       "release": {
-        "version": "0.21.0",
-        "url": "https://github.com/shadps4-emu/shadPS4/releases/download/v.0.21.0/shadps4-win64-sdl-0.21.0.zip",
-        "fileName": "shadps4-win64-sdl-0.21.0.zip",
+        "version": "0.22.0",
+        "url": "https://github.com/shadps4-emu/shadPS4/releases/download/v.0.22.0/shadps4-win64-sdl-0.22.0.zip",
+        "fileName": "shadps4-win64-sdl-0.22.0.zip",
         "installerType": "zip",
         "silentArgs": null,
-        "sha256": "95295b8f109663f70c2dac685e6232aa97be1353f6ed0a5d5e0c5dd24a797d88",
-        "size": 31725856
+        "sha256": "ca95a26142b93db98f66888cce672cda984f9dcc9e4797846f942b2fefa26938",
+        "size": 33977659
       }
     },
     {
@@ -4143,13 +4143,13 @@
       },
       "tab": "games",
       "release": {
-        "version": "2026-12-22",
+        "version": "2026-12-24",
         "url": "https://github.com/Vita3K/Vita3K/releases/download/continuous/windows-latest.zip",
         "fileName": "windows-latest.zip",
         "installerType": "zip",
         "silentArgs": null,
         "sha256": null,
-        "size": 38594939
+        "size": 38606917
       }
     },
     {
