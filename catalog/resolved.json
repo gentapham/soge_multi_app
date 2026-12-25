@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-24T07:01:06.813Z",
+  "generatedAt": "2026-12-25T07:23:11.360Z",
   "tabs": [
     {
       "id": "free",
@@ -454,8 +454,8 @@
       },
       "tab": "free",
       "release": {
-        "version": "1.27.1b",
-        "url": "https://github.com/zen-browser/desktop/releases/download/1.27.1b/zen.installer.exe",
+        "version": "1.28b",
+        "url": "https://github.com/zen-browser/desktop/releases/download/1.28b/zen.installer.exe",
         "fileName": "zen.installer.exe",
         "installerType": "nullsoft",
         "silentArgs": [
@@ -463,7 +463,7 @@
           "/PreventRebootRequired=true",
           "/DesktopShortcut=false"
         ],
-        "sha256": "fd6c2a5143868c7600bd6903f1d08c79932c03cb0fad624472586c1d7f0db37e"
+        "sha256": "5f29eb21ebc749bda9d576b6dc0145c1218dab2ce83c2410ac7c06fff45c2f17"
       }
     },
     {
@@ -1773,14 +1773,14 @@
       },
       "tab": "free",
       "release": {
-        "version": "3.10.1.0",
-        "url": "https://download.jetbrains.com/toolbox/jetbrains-toolbox-3.10.1.90348.exe",
-        "fileName": "jetbrains-toolbox-3.10.1.90348.exe",
+        "version": "3.10.2.0",
+        "url": "https://download.jetbrains.com/toolbox/jetbrains-toolbox-3.10.2.90612.exe",
+        "fileName": "jetbrains-toolbox-3.10.2.90612.exe",
         "installerType": "exe",
         "silentArgs": [
           "/headless"
         ],
-        "sha256": "2170c2a4568ade483521db4cb89f5f2b0d0c53e01e3317a407b17e4935aa2c94"
+        "sha256": "25bfd629a415f9f135bef314e81cd0cee9b1bb49cf4211d9b6db0437bd701472"
       }
     },
     {
@@ -1842,9 +1842,9 @@
       },
       "tab": "free",
       "release": {
-        "version": "9.9.5",
-        "url": "https://sourceforge.net/projects/crystaldiskinfo/files/9.9.5/CrystalDiskInfo9_9_5.exe/download",
-        "fileName": "crystaldiskinfo-9.9.5.exe",
+        "version": "9.9.6",
+        "url": "https://sourceforge.net/projects/crystaldiskinfo/files/9.9.6/CrystalDiskInfo9_9_6.exe/download",
+        "fileName": "crystaldiskinfo-9.9.6.exe",
         "installerType": "inno",
         "silentArgs": [
           "/VERYSILENT",
@@ -1852,7 +1852,7 @@
           "/NORESTART",
           "/SP-"
         ],
-        "sha256": "17cf38131d89003c666d499ccb62b5b9418b0127d7f362aeefeaa048481a8912"
+        "sha256": "85debcd404e7670f686247c9a0e5e9c41c36ba54b63742b6a7ed0469c25a1514"
       }
     },
     {
@@ -1869,9 +1869,9 @@
       },
       "tab": "free",
       "release": {
-        "version": "9.0.3",
-        "url": "https://sourceforge.net/projects/crystaldiskmark/files/9.0.3/CrystalDiskMark9_0_3.exe",
-        "fileName": "CrystalDiskMark9_0_3.exe",
+        "version": "9.0.4",
+        "url": "https://sourceforge.net/projects/crystaldiskmark/files/9.0.4/CrystalDiskMark9_0_4.exe/download",
+        "fileName": "crystaldiskmark-9.0.4.exe",
         "installerType": "inno",
         "silentArgs": [
           "/VERYSILENT",
@@ -1879,7 +1879,7 @@
           "/NORESTART",
           "/SP-"
         ],
-        "sha256": "1a255154e116a533f86535bc362f101e32d6171604cde9b6b554335856917e5e"
+        "sha256": "d20b900f98c1ebc3f252a3587eb8635aaf73db789069bbbdf10f0988e6878f93"
       }
     },
     {
@@ -1921,9 +1921,9 @@
       },
       "tab": "free",
       "release": {
-        "version": "290",
-        "url": "https://github.com/Rem0o/FanControl.Releases/releases/download/V290/FanControl_290_net_10_0_Installer.exe",
-        "fileName": "FanControl_290_net_10_0_Installer.exe",
+        "version": "291",
+        "url": "https://github.com/Rem0o/FanControl.Releases/releases/download/V291/FanControl_291_net_10_0_Installer.exe",
+        "fileName": "FanControl_291_net_10_0_Installer.exe",
         "installerType": "inno",
         "silentArgs": [
           "/VERYSILENT",
@@ -1931,7 +1931,7 @@
           "/NORESTART",
           "/SP-"
         ],
-        "sha256": "e6588dd67f545917892a71f19b7489a3503777d31064ecedf6e18d7e24220cba"
+        "sha256": "bffc1c4459f85b3e6a763438db51398574dcfcaa1c74a8b97120c2e5289c14e0"
       }
     },
     {
@@ -2856,14 +2856,14 @@
       },
       "tab": "free",
       "release": {
-        "version": "5.3.1",
-        "url": "https://sourceforge.net/projects/qbittorrent/files/qbittorrent-win32/qbittorrent-5.3.1/qbittorrent_5.3.1_x64_setup.exe/download",
-        "fileName": "qbittorrent-5.3.1.exe",
+        "version": "5.3.2",
+        "url": "https://sourceforge.net/projects/qbittorrent/files/qbittorrent-win32/qbittorrent-5.3.2/qbittorrent_5.3.2_x64_setup.exe/download",
+        "fileName": "qbittorrent-5.3.2.exe",
         "installerType": "nullsoft",
         "silentArgs": [
           "/S"
         ],
-        "sha256": "836d0f415fdf195cb861a3bc88ac603d2bf4480f78a334d512ad0e458e7c8db5"
+        "sha256": "be11da32eeaedba833c0c05a01f763f0528c41afd020addfdf0f5c9b8d2f0984"
       }
     },
     {
@@ -2935,13 +2935,13 @@
       "tab": "licensed",
       "release": {
         "version": "Microsoft 365",
-        "build": "7329808",
+        "build": "7344152",
         "url": "https://c2rsetup.officeapps.live.com/c2r/download.aspx?ProductreleaseID=O365HomePremRetail&platform=x64&language=vi-vn&version=O16GA",
         "fileName": "OfficeSetup.exe",
         "installerType": "exe",
         "silentArgs": null,
         "sha256": null,
-        "size": 7329808
+        "size": 7344152
       }
     },
     {
@@ -3916,7 +3916,7 @@
         "version": "6.0.2",
         "build": "2026-08-12|6102432|\"5cebb5b671a423443563bbd50f9b151f\"",
         "url": "https://api.mumuplayer.com/api/dl/win?channel=gw-overseas12",
-        "fileName": "MuMu_6.0.2_169kkjRC.exe",
+        "fileName": "MuMu_6.0.2_16fgpBsC.exe",
         "installerType": "exe",
         "silentArgs": null,
         "sha256": null,
@@ -4143,13 +4143,13 @@
       },
       "tab": "games",
       "release": {
-        "version": "2026-12-24",
+        "version": "2026-12-25",
         "url": "https://github.com/Vita3K/Vita3K/releases/download/continuous/windows-latest.zip",
         "fileName": "windows-latest.zip",
         "installerType": "zip",
         "silentArgs": null,
         "sha256": null,
-        "size": 38606917
+        "size": 38637490
       }
     },
     {
@@ -4232,9 +4232,9 @@
       },
       "tab": "games",
       "release": {
-        "version": "0.10.5",
-        "url": "https://github.com/mgba-emu/mgba/releases/download/0.10.5/mGBA-0.10.5-win64-installer.exe",
-        "fileName": "mGBA-0.10.5-win64-installer.exe",
+        "version": "0.11.0",
+        "url": "https://github.com/mgba-emu/mgba/releases/download/0.11.0/mGBA-0.11.0-win64-installer.exe",
+        "fileName": "mGBA-0.11.0-win64-installer.exe",
         "installerType": "inno",
         "silentArgs": [
           "/VERYSILENT",
@@ -4242,7 +4242,7 @@
           "/NORESTART",
           "/SP-"
         ],
-        "sha256": "edd0454b8fe69f20dc2f0b47f2cfc32a14e3848550762ffbb3d782e649669c6b"
+        "sha256": "9ed392c85da8572153a86faf4cbbb8cdcb5188685c48bf0f09472359b9ebdb34"
       }
     },
     {
