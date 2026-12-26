@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-25T07:23:11.360Z",
+  "generatedAt": "2026-12-26T06:58:21.976Z",
   "tabs": [
     {
       "id": "free",
@@ -3916,7 +3916,7 @@
         "version": "6.0.2",
         "build": "2026-08-12|6102432|\"5cebb5b671a423443563bbd50f9b151f\"",
         "url": "https://api.mumuplayer.com/api/dl/win?channel=gw-overseas12",
-        "fileName": "MuMu_6.0.2_16fgpBsC.exe",
+        "fileName": "MuMu_6.0.2_16l0GNhC.exe",
         "installerType": "exe",
         "silentArgs": null,
         "sha256": null,
@@ -4143,13 +4143,13 @@
       },
       "tab": "games",
       "release": {
-        "version": "2026-12-25",
+        "version": "2026-12-26",
         "url": "https://github.com/Vita3K/Vita3K/releases/download/continuous/windows-latest.zip",
         "fileName": "windows-latest.zip",
         "installerType": "zip",
         "silentArgs": null,
         "sha256": null,
-        "size": 38637490
+        "size": 38441822
       }
     },
     {
